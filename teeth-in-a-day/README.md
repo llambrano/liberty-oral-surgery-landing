@@ -20,3 +20,8 @@ Open `index.html` in a browser. Single static page, no build step.
 - Phone: (509) 822-2774 (new-patient line, confirmed by Kali)
 - Review figures (Nov 19, 2026): 1,051 Google reviews, 4.8 Spokane Valley / 4.9 Post Falls. Nov 24, 2026 pull: 71 reviews mention implants or dentures; quotes from Shanna S., Mike A. and Kathleen T. (public Google reviews, all full-arch). Videos: 4 Liberty YouTube patient stories checked against their transcripts as full-arch / All-on-4 / Teeth in a Day (Dec 1, 2026). Refresh by hand about every 6 months
 - Decide on indexing: the current page is set to noindex (fine for paid ads only)
+
+## Ad links (one campaign per region)
+- Spokane Valley ads: `.../teeth-in-a-day/?office=spokane-valley&utm_source=...&utm_campaign=...`
+- Post Falls ads: `.../teeth-in-a-day/?office=post-falls&utm_source=...&utm_campaign=...`
+The form has no office question; `office` and any utm_source / utm_medium / utm_campaign / utm_content values are sent as hidden fields with the lead. Contact step asks first name, last name, phone, email (all required).

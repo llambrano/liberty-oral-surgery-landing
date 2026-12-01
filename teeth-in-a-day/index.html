@@ -135,7 +135,7 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
 .field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
 .field input,.field select{font:inherit;font-weight:400;padding:12px 14px;border:1px solid #84929F;border-radius:10px;background:#fff}
 .quiz-nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.back{background:none;border:0;color:var(--btn);font:600 16px 'Source Sans 3',sans-serif;cursor:pointer;padding:12px 0}
+.back{white-space:nowrap;background:none;border:0;color:var(--btn);font:600 16px 'Source Sans 3',sans-serif;cursor:pointer;padding:12px 0}
 .thanks{display:none;flex-direction:column;gap:10px;text-align:center;padding:20px 0}
 .thanks.on{display:flex}
 
@@ -161,6 +161,8 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
 .avatar{width:136px;height:76px;flex:0 0 auto;border-radius:12px;object-fit:cover;object-position:46% 12%;border:3px solid #fff;box-shadow:0 2px 8px rgba(15,42,68,.18)}
 .incl-mini{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:14px;color:var(--body);border-top:1px solid var(--line);padding-top:14px}
 .incl-mini > span:first-child{grid-column:1/-1}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:420px){.two-col{grid-template-columns:1fr}}
 .ferr{display:none;color:#B42318;font-size:13px;font-weight:600}
 .field.bad input{border-color:#B42318;box-shadow:0 0 0 3px rgba(180,35,24,.12)}
 .field.bad .ferr{display:block}
@@ -291,14 +293,15 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
           </fieldset>
         </div>
         <div class="qstep" data-step="4">
-          <span class="qtitle" tabindex="-1">Where should we call you?</span>
+          <span class="qtitle" tabindex="-1">How can we reach you?</span>
           <div class="err-summary" id="err" role="alert" hidden></div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px">
+          <div class="two-col">
             <label class="field">First name<input type="text" name="first_name" autocomplete="given-name" required aria-describedby="e-first"><span class="ferr" id="e-first">Please add your first name.</span></label>
-            <label class="field">Phone<input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="(509) 555-0123" maxlength="14" required aria-describedby="e-phone"><span class="ferr" id="e-phone">Please add a 10-digit phone number.</span></label>
+            <label class="field">Last name<input type="text" name="last_name" autocomplete="family-name" required aria-describedby="e-last"><span class="ferr" id="e-last">Please add your last name.</span></label>
           </div>
-          <label class="field">Closest office <a class="q" href="#q16" style="align-self:flex-start;margin:0">Q16 · Kali</a><select name="office"><option>Spokane Valley, WA</option><option>Post Falls, ID</option></select></label>
-          <label style="display:flex;gap:10px;align-items:center;font-size:15px;min-height:44px"><input type="checkbox" name="referral" style="width:20px;height:20px">My dentist referred me</label>
+          <label class="field">Phone<input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="(509) 555-0123" maxlength="14" required aria-describedby="e-phone"><span class="ferr" id="e-phone">Please add a 10-digit phone number.</span></label>
+          <input type="hidden" name="office" id="office" value="">
+          <label class="field">Email<input type="email" name="email" autocomplete="email" inputmode="email" placeholder="name@example.com" required aria-describedby="e-email"><span class="ferr" id="e-email">Please add a valid email address.</span></label>
         </div>
         <div class="quiz-nav" id="quiz-nav">
           <button type="button" class="back" id="back" style="visibility:hidden">← Back</button>
@@ -725,12 +728,23 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
     else if(d.length) o='('+d;
     phone.value=o; if(d.length===10) phone.closest('.field').classList.remove('bad');
   });
-  form.querySelector('input[name=first_name]').addEventListener('input',function(e){ if(e.target.value.trim()) e.target.closest('.field').classList.remove('bad'); });
+  ['first_name','last_name','email'].forEach(function(n){ form.querySelector('input[name='+n+']').addEventListener('input',function(e){ if(e.target.value.trim()) e.target.closest('.field').classList.remove('bad'); }); });
+
+  // Office comes from the ad link (?office=spokane-valley or ?office=post-falls), not from the patient
+  (function(){
+    var m=location.search.match(/[?&]office=([^&]+)/), v=m?decodeURIComponent(m[1]).toLowerCase():'';
+    var map={'spokane-valley':'Spokane Valley, WA','spokane':'Spokane Valley, WA','post-falls':'Post Falls, ID','postfalls':'Post Falls, ID'};
+    document.getElementById('office').value=map[v]||'';
+    ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(k){
+      var mm=location.search.match(new RegExp('[?&]'+k+'=([^&]+)')); if(mm){var i=document.createElement('input');i.type='hidden';i.name=k;i.value=decodeURIComponent(mm[1]);form.appendChild(i);}
+    });
+  })();
   function radiosOk(n){ return !!form.querySelector('.qstep[data-step="'+n+'"] input[type=radio]:checked'); }
   function contactErrors(){
-    var bad=[], fn=form.querySelector('input[name=first_name]');
-    if(!fn.value.trim()) bad.push(fn);
+    var bad=[], q=function(n){return form.querySelector('input[name='+n+']');};
+    ['first_name','last_name'].forEach(function(n){ if(!q(n).value.trim()) bad.push(q(n)); });
     if(phone.value.replace(/\D/g,'').length!==10) bad.push(phone);
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(q('email').value.trim())) bad.push(q('email'));
     form.querySelectorAll('.qstep[data-step="4"] .field').forEach(function(f){f.classList.remove('bad');});
     bad.forEach(function(i){i.closest('.field').classList.add('bad');});
     return bad;
@@ -753,7 +767,7 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
       tries++;
       err.hidden=false;
       err.className='err-summary '+(tries>1?'red':'amber');
-      err.textContent=tries>1?'Please fill in the highlighted '+(bad.length>1?'fields':'field')+' so we can call you.':'Almost there. '+(bad.length>1?'2 fields still need':'1 field still needs')+' an answer.';
+      err.textContent=tries>1?'Please fill in the highlighted '+(bad.length>1?'fields':'field')+' so we can reach you.':'Almost there. '+bad.length+(bad.length>1?' fields still need':' field still needs')+' an answer.';
       bad[0].focus();
       return;
     }
