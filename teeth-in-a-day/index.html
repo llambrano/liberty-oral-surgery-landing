@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teeth in a Day in Spokane Valley &amp; Post Falls | Liberty Oral Surgery</title>
+<meta name="description" content="Teeth in a Day full-arch dental implants with Dr. Bryan McLelland in Spokane Valley, WA and Post Falls, ID. One surgeon, one flat fee, fixed teeth the day of surgery.">
+<link rel="icon" href="assets/liberty-oral-surgery-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#36A9E1; --btn:#1C6FA6; --btn-hover:#155882; --navy:#1F3346; --navy-2:#1A3D57;
+  --ink:#23303B; --body:#4A5560; --muted:#5B6670; --line:#E2E8ED; --line-2:#C8D3DC;
+  --tint:#F3F8FC; --chip:#E1F2FB; --star:#B45309;
+  --ask-bg:#FFF6C2; --ask-line:#E3B505; --ask-ink:#6B4E00;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;font-family:'Source Sans 3',system-ui,sans-serif;color:var(--ink)}
+a{color:var(--btn)} a:hover{color:var(--btn-hover)}
+img{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{scroll-margin-top:90px}
+h1,h2,h3{font-family:'Source Sans 3',sans-serif;color:var(--navy);margin:0}
+h2{font-weight:800;font-size:38px;line-height:1.15}
+h3{font-size:19px}
+p{margin:0}
+.lead{font-size:18px;line-height:1.6;color:var(--body)}
+.small{font-size:15px;line-height:1.55;color:var(--muted)}
+.chip{align-self:flex-start;background:var(--chip);color:#155882;font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px}
+.btn{display:inline-block;background:var(--btn);color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:16px 26px;border-radius:12px;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--btn-hover);color:#fff}
+.btn-ghost{display:inline-block;background:#fff;color:var(--navy);text-decoration:none;font-weight:600;font-size:17px;padding:15px 24px;border-radius:12px;border:1px solid var(--line-2)}
+.card{border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px;background:#fff}
+.grid{display:grid;gap:20px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.sec{padding:88px 0;display:flex;flex-direction:column;gap:40px}
+.sec-head{display:flex;flex-direction:column;gap:12px;max-width:740px}
+.check{display:flex;gap:8px;align-items:flex-start}
+.check svg{flex:0 0 18px;margin-top:2px}
+.stars{color:var(--star);letter-spacing:2px}
+.num{width:40px;height:40px;border-radius:999px;background:var(--btn);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+
+/* ---------- Review markers (light yellow = needs Kali or Bryan) ---------- */
+.ask{background:var(--ask-bg);box-shadow:0 0 0 2px var(--ask-bg);border-bottom:2px dashed var(--ask-line);border-radius:3px}
+.ask-block{background:var(--ask-bg);border:2px dashed var(--ask-line);border-radius:16px;position:relative}
+.q{display:inline-flex;align-items:center;gap:4px;vertical-align:middle;margin-left:6px;background:var(--ask-line);color:#3D2C00;font-size:11px;font-weight:800;letter-spacing:.02em;padding:2px 7px;border-radius:999px;text-decoration:none;white-space:nowrap;line-height:1.5}
+.q:hover{background:#C99E00;color:#3D2C00}
+.ask-block > .q{position:absolute;top:-11px;right:14px;margin:0}
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;color:var(--ask-ink);font-size:15px;line-height:1.45;padding:24px}
+.ph strong{font-size:16px}
+.review-banner{background:var(--ask-bg);border-bottom:1px solid var(--ask-line);color:#3D2C00;font-size:15px}
+.review-banner .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px}
+.review-toggle{position:fixed;left:16px;bottom:16px;z-index:40;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:10px 16px;font:600 14px 'Source Sans 3',sans-serif;cursor:pointer;box-shadow:0 6px 20px rgba(15,42,68,.25)}
+body.clean .ask{background:none;box-shadow:none;border-bottom:0}
+body.clean .ask-block{background:var(--tint);border:2px dashed var(--line-2)}
+body.clean .q, body.clean .review-banner, body.clean #questions{display:none}
+body.clean .ph{color:var(--muted)}
+
+/* ---------- Header ---------- */
+header.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);border-top:4px solid var(--brand)}
+header.top .wrap{padding-top:14px;padding-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.desk-nav{display:flex;gap:28px;font-size:15px;font-weight:500}
+.desk-nav a{color:var(--ink);text-decoration:none}
+.head-cta{display:flex;align-items:center;gap:12px}
+.head-cta .tel{color:var(--navy);font-weight:600;text-decoration:none;font-size:15px;padding:12px 4px}
+.head-cta .btn{font-size:15px;padding:12px 20px;border-radius:10px}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--tint)}
+.hero .wrap{padding-top:72px;padding-bottom:64px;display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.hero-copy{flex:1 1 540px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.hero h1{font-weight:300;font-size:54px;line-height:1.1;letter-spacing:-.01em}
+.hero h1 strong{font-weight:700}
+.hero-side{flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.proof{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;padding-top:6px;font-size:15px}
+.proof .sep{width:1px;height:22px;background:var(--line-2)}
+.incl{background:#fff;border-radius:16px;padding:22px 24px;box-shadow:0 8px 28px rgba(15,42,68,.08);display:flex;flex-direction:column;gap:12px}
+.incl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;font-size:15px;color:var(--body)}
+
+/* ---------- Self-ID cards ---------- */
+.who{cursor:pointer;text-align:left;font:inherit;transition:border-color .15s, box-shadow .15s}
+.who:hover{border-color:var(--brand);box-shadow:0 8px 24px rgba(15,42,68,.08)}
+.who .go{font-weight:600;color:var(--btn);font-size:15px;margin-top:4px}
+
+/* ---------- Steps ---------- */
+.step{border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.step .when{font-size:13px;font-weight:800;letter-spacing:.06em;color:var(--brand);text-transform:uppercase}
+
+/* ---------- Dark band ---------- */
+.dark{background:var(--navy);color:#fff}
+.dark h2,.dark h3{color:#fff}
+.dark .lead{color:#D6E2EB}
+.dark .chip{background:#1F4561;color:#BEE3F6}
+
+/* ---------- Table ---------- */
+.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:16px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.cmp th,.cmp td{padding:16px 18px;border-bottom:1px solid var(--line);text-align:left}
+.cmp thead th{background:var(--tint);font-weight:800;color:var(--navy);font-size:16px}
+.cmp thead th.us{background:var(--btn);color:#fff}
+.cmp td.c{text-align:center;width:22%}
+.cmp td.us{background:#F5FAFE}
+.cmp tr:last-child td{border-bottom:0}
+.cmp .row-note{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.yes{color:var(--btn);font-weight:800;font-size:20px}
+.no{color:#A3AEB8;font-size:20px}
+
+/* ---------- FAQ ---------- */
+details summary{list-style:none;cursor:pointer}
+details summary::-webkit-details-marker{display:none}
+details[open] .faq-plus{transform:rotate(45deg)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font-weight:700;font-size:18px;color:var(--navy)}
+.faq-plus{font-size:26px;color:var(--btn);transition:transform .2s}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details p{margin:0 0 22px;font-size:16px;line-height:1.65;color:var(--body)}
+
+/* ---------- Candidacy form ---------- */
+.book{background:var(--btn);color:#fff}
+.book .wrap{padding-top:80px;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+.quiz{flex:1 1 460px;min-width:0;background:#fff;color:var(--ink);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:18px}
+.bar{height:6px;background:var(--line);border-radius:999px;overflow:hidden}
+.bar span{display:block;height:100%;width:25%;background:var(--brand);transition:width .25s}
+.qstep{display:none;flex-direction:column;gap:12px}
+.qstep.on{display:flex}
+.qstep legend,.qtitle{font-weight:800;font-size:20px;color:var(--navy);padding:0}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;border:1px solid var(--line-2);border-radius:12px;padding:14px 16px;font-size:16px;cursor:pointer;background:#fff}
+.opt:hover{border-color:var(--brand)}
+.opt input{width:18px;height:18px;accent-color:var(--btn)}
+.opt:has(input:checked){border-color:var(--btn);background:#F5FAFE}
+.field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.field input,.field select{font:inherit;font-weight:400;padding:12px 14px;border:1px solid #84929F;border-radius:10px;background:#fff}
+.quiz-nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.back{background:none;border:0;color:var(--btn);font:600 16px 'Source Sans 3',sans-serif;cursor:pointer;padding:12px 0}
+.thanks{display:none;flex-direction:column;gap:10px;text-align:center;padding:20px 0}
+.thanks.on{display:flex}
+
+/* ---------- Questions list ---------- */
+#questions{background:#FFFBE6;border-top:3px dashed var(--ask-line)}
+#questions ol{margin:0;padding-left:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px}
+#questions li{background:#fff;border:1px solid #F0DE8A;border-radius:12px;padding:14px 16px;display:flex;gap:12px;font-size:15px;line-height:1.5;color:var(--ink);scroll-margin-top:100px}
+#questions li:target{outline:3px solid var(--ask-line)}
+#questions .qn{flex:0 0 auto;background:var(--ask-line);color:#3D2C00;font-weight:800;font-size:12px;border-radius:999px;padding:3px 8px;height:fit-content}
+#questions .who-tag{font-weight:700;color:var(--ask-ink)}
+
+.mobile-bar{display:none}
+@media (max-width:720px){
+  .desk-nav,.head-cta{display:none !important}
+  .mobile-bar{display:flex !important}
+  .hero h1{font-size:38px}
+  h2{font-size:30px}
+  .incl-grid{grid-template-columns:1fr}
+  .cmp th,.cmp td{padding:12px 10px;font-size:14px}
+  .review-toggle{bottom:84px}
+}
+</style>
+</head>
+<body>
+
+<!-- Review banner: only shows while review notes are on -->
+<div class="review-banner" role="note">
+  <div class="wrap">
+    <span><strong>Draft for review.</strong> Everything in <span class="ask">light yellow</span> needs input from Kali or Bryan. Each tag (<a class="q" href="#questions">Q1</a>) links to the question list at the bottom.</span>
+    <a href="#questions" style="font-weight:700;color:#3D2C00">See all 19 questions ↓</a>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="top">
+  <div class="wrap">
+    <a href="#top" aria-label="Liberty Oral Surgery home" style="display:flex;align-items:center"><img src="assets/liberty-oral-surgery-logo.svg" alt="Liberty Oral Surgery" style="height:54px;width:auto;display:block"></a>
+    <nav class="desk-nav" aria-label="Page sections">
+      <a href="#how">How it works</a>
+      <a href="#results">Results</a>
+      <a href="#compare">Why Liberty</a>
+      <a href="#cost">Cost</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="head-cta">
+      <a class="tel" href="tel:5098222774">Call (509) 822-2774</a>
+      <a class="btn" href="#book">See if I'm a candidate</a>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="top" class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="chip">Teeth in a Day · Full-arch dental implants</span>
+      <h1>Failing teeth or loose dentures in the morning. <strong>A fixed, natural-looking smile by the afternoon.</strong></h1>
+      <p class="lead" style="max-width:580px">Dr. Bryan McLelland, <span class="ask">board-certified oral and maxillofacial surgeon with [XX] years in practice</span><a class="q" href="#q1">Q1 · Bryan</a>, replaces a full arch of teeth with implants and <span class="ask">fixed temporary teeth on the same day</span><a class="q" href="#q3">Q3 · Bryan</a> — in Spokane Valley and Post Falls, for one flat fee.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn" href="#book">See if I'm a candidate</a>
+        <a class="btn-ghost" href="tel:5098222774">Call (509) 822-2774</a>
+      </div>
+      <div class="proof">
+        <span style="display:flex;align-items:center;gap:10px"><span class="stars" style="font-size:20px" aria-hidden="true">★★★★★</span><span><strong>1,051</strong> Google reviews · 4.8 Spokane Valley · 4.9 Post Falls</span></span>
+        <span class="sep" aria-hidden="true"></span>
+        <span><span class="ask"><strong>[###]</strong> full-arch cases completed</span><a class="q" href="#q2">Q2 · Bryan</a></span>
+      </div>
+    </div>
+    <div class="hero-side">
+      <img src="assets/teeth-in-a-day-senior-patient.jpg" alt="Smiling senior patient in the dental chair with a Liberty Oral Surgery team member" style="width:100%;height:340px;object-fit:cover;object-position:52% 25%;border-radius:20px;display:block">
+      <div class="incl">
+        <span style="font-weight:700;font-size:17px;color:var(--navy)">Your free consultation includes <a class="q" href="#q4">Q4 · Kali</a></span>
+        <div class="incl-grid">
+          <span class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Exam with Dr. McLelland</span>
+          <span class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span class="ask">3D CT scan of your jaw</span></span>
+          <span class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Whether you're a candidate</span>
+          <span class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>One flat price, in writing</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Is this you? -->
+<section id="you" class="wrap sec" style="padding-bottom:40px">
+  <div class="sec-head">
+    <h2>Is this you?</h2>
+    <p class="lead">Teeth in a Day is built for people who need most or all of their teeth replaced on the top, the bottom, or both. Pick the one that sounds like you.</p>
+  </div>
+  <div class="grid g3">
+    <button class="card who" data-pick="dentures" type="button">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#36A9E1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9c0-2 2-4 8-4s8 2 8 4v2c0 5-3 8-8 8s-8-3-8-8z"/><path d="M8 11v3M12 11v4M16 11v3"/></svg>
+      <h3>I wear dentures and I'm tired of them</h3>
+      <p class="small">They slip when you eat or talk, rub sore spots, and need adhesive every day.</p>
+      <span class="go">Check if I'm a candidate →</span>
+    </button>
+    <button class="card who" data-pick="failing" type="button">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#36A9E1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.5 5L18 9.5 13.5 11 12 16l-1.5-5L6 9.5 10.5 8z"/><path d="M12 16v5"/></svg>
+      <h3>My teeth are failing or loose</h3>
+      <p class="small">Repeated infections, broken teeth, gum disease, or more fillings and crowns every year.</p>
+      <span class="go">Check if I'm a candidate →</span>
+    </button>
+    <button class="card who" data-pick="missing" type="button">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#36A9E1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="3"/><path d="M9 7v10M15 7v10" stroke-dasharray="2 2"/></svg>
+      <h3>I'm missing several teeth</h3>
+      <p class="small">Gaps make chewing hard and have you covering your smile in photos.</p>
+      <span class="go">Check if I'm a candidate →</span>
+    </button>
+  </div>
+</section>
+
+<!-- How it works -->
+<section id="how" class="wrap sec">
+  <div class="sec-head">
+    <h2>How Teeth in a Day works</h2>
+    <p class="lead">"In a day" means you leave surgery with a full set of fixed teeth. Your gums and bone then heal around the implants before your final, custom teeth go in.</p>
+  </div>
+  <div class="grid g4">
+    <div class="step">
+      <span class="num">1</span>
+      <span class="when">Consultation</span>
+      <h3>Exam, 3D scan and plan</h3>
+      <p class="small">Dr. McLelland checks your bone and gums, answers your questions, and gives you one flat price.</p>
+    </div>
+    <div class="step">
+      <span class="num">2</span>
+      <span class="when">Surgery day</span>
+      <h3>New teeth the same day</h3>
+      <p class="small">Any remaining teeth come out, implants go in, and a fixed set of temporary teeth is attached before you go home. <a class="q" href="#q3">Q3 · Bryan</a></p>
+    </div>
+    <div class="step">
+      <span class="num">3</span>
+      <span class="when"><span class="ask">About [3–6] months</span></span>
+      <h3>Healing</h3>
+      <p class="small">The implants fuse with your jawbone. You eat soft foods at first, with check-ups along the way. <a class="q" href="#q5">Q5 · Bryan</a></p>
+    </div>
+    <div class="step">
+      <span class="num">4</span>
+      <span class="when">Final teeth</span>
+      <h3>Your permanent smile</h3>
+      <p class="small">Your final teeth are made to fit your face and bite <span class="ask">— in [material], with your own dentist involved</span>. <a class="q" href="#q13">Q13 · Bryan</a></p>
+    </div>
+  </div>
+  <div class="grid g2">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div style="border-radius:16px;background:var(--tint);padding:28px;display:flex;flex-direction:column;gap:14px">
+        <span style="font-weight:700;font-size:20px;color:var(--navy)">Comfortable from start to finish <a class="q" href="#q6">Q6 · Kali</a></span>
+        <p class="small" style="color:var(--body)">If you've been afraid of dentists, you're in good company here. You won't feel the surgery, and we'll talk through sedation so you can choose what fits you.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span class="ask" style="background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:8px 14px;font-size:14px;box-shadow:none;border-bottom:2px dashed var(--ask-line)">IV sedation</span>
+          <span class="ask" style="background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:8px 14px;font-size:14px;box-shadow:none;border-bottom:2px dashed var(--ask-line)">General anesthesia</span>
+          <span class="ask" style="background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:8px 14px;font-size:14px;box-shadow:none;border-bottom:2px dashed var(--ask-line)">Local anesthesia</span>
+        </div>
+      </div>
+      <div class="ask-block" style="padding:24px;display:flex;flex-direction:column;gap:8px">
+        <a class="q" href="#q7">Q7 · Bryan</a>
+        <span class="chip" style="background:#fff">Recovery support with Nelva</span>
+        <span style="font-weight:700;font-size:18px;color:var(--navy)">Help at home after surgery</span>
+        <p class="small" style="color:var(--body)">Nelva, our virtual recovery coach, sends the right instructions on the right day — what to eat, how to clean around your new teeth, and what's normal — and you can call it whenever a question comes up.</p>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
+      <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;background:#1D6E99 url(assets/implants-video-poster.jpg) center/cover no-repeat">
+        <iframe src="https://www.youtube-nocookie.com/embed/TydQfSUj1aE?rel=0" title="Considering dental implants? A short overview from Liberty Oral Surgery" loading="lazy" style="border:0;position:absolute;inset:0;width:100%;height:100%" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <span style="font-size:15px;color:var(--body)">Considering dental implants? A short overview from our team.</span>
+    </div>
+  </div>
+</section>
+
+<!-- Results -->
+<section id="results" class="dark">
+  <div class="wrap sec">
+    <div class="sec-head">
+      <span class="chip">Real Liberty patients</span>
+      <h2>"I can eat an apple now."</h2>
+      <p class="lead">In their own words — a patient who was terrified of dentists, a dentist who became a patient, and families who came to us for a parent's new teeth.</p>
+    </div>
+    <div class="grid g2">
+      <figure style="margin:0;background:var(--navy-2);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;position:relative">
+        <a href="#q8" style="position:relative;display:block" aria-label="Watch Kathleen's story">
+          <img src="assets/kathleen-before-after.jpg" alt="Kathleen before and after Teeth in a Day" style="width:100%;height:300px;object-fit:cover;display:block">
+          <span style="position:absolute;left:16px;bottom:16px;background:#fff;color:var(--navy);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px">▶ Watch Kathleen's story</span>
+        </a>
+        <a class="q" href="#q8" style="position:absolute;top:12px;right:12px;margin:0">Q8 · Kali · video link</a>
+        <div style="padding:24px;display:flex;flex-direction:column;gap:12px">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <blockquote style="margin:0;font-size:18px;line-height:1.55">"I've always been petrified of dentists… The implants were really a piece of cake. It's like having your own teeth. I can eat an apple now."</blockquote>
+          <figcaption style="font-size:14px;color:#BEE3F6"><strong style="color:#fff">Kathleen B.</strong> · Wore dentures before implants</figcaption>
+        </div>
+      </figure>
+      <figure style="margin:0;background:var(--navy-2);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;position:relative">
+        <a href="#q8" style="position:relative;display:block" aria-label="Watch Donna's story">
+          <img src="assets/donna-testimonial.jpg" alt="Donna, a retired dentist, at the Liberty office" style="width:100%;height:300px;object-fit:cover;object-position:50% 30%;display:block">
+          <span style="position:absolute;left:16px;bottom:16px;background:#fff;color:var(--navy);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px">▶ Watch Donna's story</span>
+        </a>
+        <a class="q" href="#q8" style="position:absolute;top:12px;right:12px;margin:0">Q8 · Kali · video link</a>
+        <div style="padding:24px;display:flex;flex-direction:column;gap:12px">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <blockquote style="margin:0;font-size:18px;line-height:1.55">"I'm a retired dentist. When I needed implants, who would I trust? Dr. McLelland. If you want someone a dentist would go to, I highly recommend him."</blockquote>
+          <figcaption style="font-size:14px;color:#BEE3F6"><strong style="color:#fff">Donna</strong> · Retired dentist · Referred patients for ~20 years</figcaption>
+        </div>
+      </figure>
+    </div>
+    <div class="grid g3">
+      <figure style="margin:0;background:#fff;color:var(--ink);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px">
+        <span class="stars" role="img" aria-label="5 stars">★★★★★</span>
+        <blockquote style="margin:0;font-size:16px;line-height:1.6">“My dad, 77, had 6 upper implants and a bolt-in denture procedure done by Dr. McLelland… Kali did an amazing job helping me get the loan needed for this procedure… He is thrilled to have teeth again.”</blockquote>
+        <figcaption style="font-size:14px;color:var(--muted);margin-top:auto"><strong style="color:var(--navy)">Shanna S.</strong> · Upper implants for her dad · Google</figcaption>
+      </figure>
+      <figure style="margin:0;background:#fff;color:var(--ink);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px">
+        <span class="stars" role="img" aria-label="5 stars">★★★★★</span>
+        <blockquote style="margin:0;font-size:16px;line-height:1.6">“A phenomenal job with my mother’s all-on-one dental implant surgery… It was a long day but they took excellent care of her and made her feel comfortable throughout the process.”</blockquote>
+        <figcaption style="font-size:14px;color:var(--muted);margin-top:auto"><strong style="color:var(--navy)">Mike A.</strong> · Full-arch implants for his mother · Google</figcaption>
+      </figure>
+      <figure style="margin:0;background:#fff;color:var(--ink);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px">
+        <span class="stars" role="img" aria-label="5 stars">★★★★★</span>
+        <blockquote style="margin:0;font-size:16px;line-height:1.6">“A dentist I trust immediately recommended Dr McLelland… It’s very matter of fact, honest, and straight forward… He and his staff made what could be difficult seem simple to me.”</blockquote>
+        <figcaption style="font-size:14px;color:var(--muted);margin-top:auto"><strong style="color:var(--navy)">Mick W.</strong> · Dental implant, age 75 · Google</figcaption>
+      </figure>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:#2E4A63;border-radius:16px;overflow:hidden">
+      <div style="background:var(--navy-2);padding:22px;display:flex;flex-direction:column;gap:4px"><span style="font-weight:800;font-size:30px;line-height:1">4.8<span style="font-size:18px;color:#7CC8EE"> ★</span> / 4.9<span style="font-size:18px;color:#7CC8EE"> ★</span></span><span style="font-size:14px;color:#BEE3F6">1,051 Google reviews across both offices</span></div>
+      <div style="background:var(--navy-2);padding:22px;display:flex;flex-direction:column;gap:4px"><span style="font-weight:800;font-size:30px;line-height:1">71</span><span style="font-size:14px;color:#BEE3F6">reviews mention implants or dentures</span></div>
+      <div style="background:var(--navy-2);padding:22px;display:flex;flex-direction:column;gap:4px;position:relative"><a class="q" href="#q2" style="position:absolute;top:10px;right:10px;margin:0">Q2 · Bryan</a><span style="font-weight:800;font-size:30px;line-height:1"><span class="ask" style="color:var(--ink)">[###]</span></span><span style="font-size:14px;color:#BEE3F6">full-arch cases completed</span></div>
+      <div style="background:var(--navy-2);padding:22px;display:flex;flex-direction:column;gap:4px;position:relative"><a class="q" href="#q19" style="position:absolute;top:10px;right:10px;margin:0">Q19 · Bryan</a><span style="font-weight:800;font-size:22px;line-height:1.15"><span class="ask" style="color:var(--ink)">AAAHC-accredited</span></span><span style="font-size:14px;color:#BEE3F6">surgery center</span></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- Compare -->
+<section id="compare" class="wrap sec">
+  <div class="sec-head">
+    <h2>Why choose Liberty for your new smile</h2>
+    <p class="lead">Full-arch implants are a big decision. Here's how a local oral surgery practice compares with the national implant chains. <a class="q" href="#q9">Q9 · Bryan</a></p>
+  </div>
+  <div style="overflow-x:auto">
+    <table class="cmp">
+      <thead>
+        <tr><th scope="col">What you get</th><th scope="col" class="us" style="text-align:center">Liberty Oral Surgery</th><th scope="col" style="text-align:center"><span class="ask">National implant chains</span></th></tr>
+      </thead>
+      <tbody>
+        <tr><td>One flat, all-inclusive fee</td><td class="c us"><span class="yes" aria-label="Yes">✓</span></td><td class="c"><span class="yes" style="color:#7FA9C7" aria-label="Yes">✓</span></td></tr>
+        <tr><td>Extractions included</td><td class="c us"><span class="yes" aria-label="Yes">✓</span></td><td class="c"><span class="yes" style="color:#7FA9C7" aria-label="Yes">✓</span></td></tr>
+        <tr><td>Routine bone grafting included</td><td class="c us"><span class="yes" aria-label="Yes">✓</span></td><td class="c"><span class="yes" style="color:#7FA9C7" aria-label="Yes">✓</span></td></tr>
+        <tr><td>Long-term temporary teeth on surgery day</td><td class="c us"><span class="yes" aria-label="Yes">✓</span></td><td class="c"><span class="yes" style="color:#7FA9C7" aria-label="Yes">✓</span></td></tr>
+        <tr><td>In-house financing</td><td class="c us"><span class="yes" aria-label="Yes">✓</span></td><td class="c"><span class="yes" style="color:#7FA9C7" aria-label="Yes">✓</span></td></tr>
+        <tr><td><strong>Final teeth included in the price</strong></td><td class="c us"><span class="yes" aria-label="Yes">✓</span></td><td class="c"><span class="no" aria-label="No">—</span></td></tr>
+        <tr><td><strong>Keep working with your own dentist</strong></td><td class="c us"><span class="yes" aria-label="Yes">✓</span></td><td class="c"><span class="no" aria-label="No">—</span></td></tr>
+        <tr><td><strong>The same surgeon at every visit</strong><span class="row-note">Dr. McLelland plans, places and follows your case.</span></td><td class="c us"><span class="yes" aria-label="Yes">✓</span></td><td class="c"><span class="no" aria-label="No">—</span></td></tr>
+        <tr><td><strong>Stay local</strong><span class="row-note">Spokane Valley and Post Falls — no travel for follow-ups.</span></td><td class="c us"><span class="yes" aria-label="Yes">✓</span></td><td class="c"><span class="no" aria-label="No">—</span></td></tr>
+        <tr><td><strong>Warranty available</strong><span class="row-note"><span class="ask">[Warranty terms]</span> <a class="q" href="#q12">Q12 · Bryan</a></span></td><td class="c us"><span class="yes" aria-label="Yes">✓</span></td><td class="c"><span class="no" aria-label="No">—</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="grid g2">
+    <div class="card" style="background:var(--tint);border:0;padding:28px">
+      <span style="font-weight:700;font-size:18px;color:var(--navy)">Traditional dentures</span>
+      <span class="check small"><span class="no" style="font-size:16px">—</span>Removable; can slip when eating or talking</span>
+      <span class="check small"><span class="no" style="font-size:16px">—</span>Adhesive and soaking every day</span>
+      <span class="check small"><span class="no" style="font-size:16px">—</span>Jawbone keeps shrinking, so fit changes over time</span>
+      <span class="check small"><span class="no" style="font-size:16px">—</span>Hard and chewy foods are difficult</span>
+    </div>
+    <div class="card" style="background:var(--navy);border:0;padding:28px;color:#fff">
+      <span style="font-weight:700;font-size:18px">Teeth in a Day implants</span>
+      <span class="check" style="font-size:15px;color:#D6E2EB"><span style="color:#7CC8EE;font-weight:800">✓</span>Fixed in place; brushed like natural teeth</span>
+      <span class="check" style="font-size:15px;color:#D6E2EB"><span style="color:#7CC8EE;font-weight:800">✓</span>No adhesives, no taking them out at night</span>
+      <span class="check" style="font-size:15px;color:#D6E2EB"><span style="color:#7CC8EE;font-weight:800">✓</span>Implants help preserve the jawbone</span>
+      <span class="check" style="font-size:15px;color:#D6E2EB"><span style="color:#7CC8EE;font-weight:800">✓</span>Bite into an apple again once healed</span>
+    </div>
+  </div>
+</section>
+
+<!-- Cost -->
+<section id="cost" style="background:var(--tint)">
+  <div class="wrap sec">
+    <div class="sec-head">
+      <h2>Cost, financing &amp; insurance</h2>
+      <p class="lead">One flat fee covers your whole treatment, and you'll have it in writing at your consultation — before anything is scheduled.</p>
+    </div>
+    <div class="grid g3">
+      <div class="ask-block" style="padding:28px;display:flex;flex-direction:column;gap:10px">
+        <a class="q" href="#q10">Q10 · Bryan</a>
+        <span style="font-weight:700;font-size:20px;color:var(--navy)">What it costs</span>
+        <span style="font-weight:800;font-size:40px;color:var(--navy);line-height:1">$[XX,XXX]<span style="font-size:17px;font-weight:600;color:var(--muted)"> per arch</span></span>
+        <span class="small" style="color:var(--body)">or about <strong>$[XXX]/month</strong> with approved financing. Your exact price depends on your 3D scan.</span>
+      </div>
+      <div class="card" style="padding:28px;border:0">
+        <span style="font-weight:700;font-size:20px;color:var(--navy)">What the fee includes <a class="q" href="#q11">Q11 · Bryan</a></span>
+        <span class="check small"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span class="ask">Consultation and 3D scan</span></span>
+        <span class="check small"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span class="ask">Extractions and routine grafting</span></span>
+        <span class="check small"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span class="ask">Implants and sedation</span></span>
+        <span class="check small"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span class="ask">Same-day temporary teeth</span></span>
+        <span class="check small"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span class="ask">Final teeth and follow-up visits</span></span>
+      </div>
+      <div class="card" style="padding:28px;border:0">
+        <span style="font-weight:700;font-size:20px;color:var(--navy)">Monthly payments</span>
+        <p class="small" style="color:var(--body)">Spread the cost over time with Cherry — no hard credit check to see your options, and 0% APR plans for those who qualify.</p>
+        <a href="https://pay.withcherry.com/liberty-oral--facial-surgery" style="align-self:flex-start;background:#fff;color:var(--btn);border:1px solid var(--btn);text-decoration:none;font-weight:600;font-size:15px;padding:12px 18px;border-radius:10px">See my payment options</a>
+        <span style="font-weight:700;font-size:17px;color:var(--navy);padding-top:8px">Insurance <a class="q" href="#q14">Q14 · Kali</a></span>
+        <p class="small"><span class="ask">Dental and some medical plans may cover part of treatment. We'll check your benefits and bill your insurance for you.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Doctor -->
+<section id="doctor" class="wrap sec">
+  <div style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+    <div style="flex:1 1 360px;min-width:0;position:relative">
+      <img src="assets/dr-mclelland-consult.jpg" alt="Dr. Bryan McLelland reviewing a treatment plan with a patient" style="width:100%;height:400px;object-fit:cover;object-position:60% 35%;border-radius:20px;display:block">
+      <a class="q" href="#q17" style="position:absolute;top:12px;right:12px;margin:0">Q17 · Kali · optional</a>
+    </div>
+    <div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:16px">
+      <span class="chip">Meet your surgeon</span>
+      <h2>Dr. Bryan McLelland, DDS</h2>
+      <p class="lead">Dr. McLelland plans your case, places your implants, and sees you at every follow-up. Patients describe him as compassionate and easygoing — he tells you everything that's going to happen before it does.</p>
+      <div class="ask-block" style="padding:22px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px">
+        <a class="q" href="#q1">Q1 · Bryan</a>
+        <span class="check small" style="color:var(--ink)"><span style="color:var(--btn);font-weight:800">✓</span>[Board certification]</span>
+        <span class="check small" style="color:var(--ink)"><span style="color:var(--btn);font-weight:800">✓</span>[Dental school &amp; residency]</span>
+        <span class="check small" style="color:var(--ink)"><span style="color:var(--btn);font-weight:800">✓</span>[XX] years in practice</span>
+        <span class="check small" style="color:var(--ink)"><span style="color:var(--btn);font-weight:800">✓</span>[###] full-arch cases</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="max-width:880px;margin:0 auto;padding:40px 24px 88px;display:flex;flex-direction:column;gap:28px">
+  <h2>Common questions <a class="q" href="#q15">Q15 · Bryan</a></h2>
+  <div class="faq" style="display:flex;flex-direction:column;border-top:1px solid var(--line)">
+    <details><summary>Am I a candidate if I've lost bone or worn dentures for years?<span class="faq-plus" aria-hidden="true">+</span></summary><p><span class="ask">Often, yes. Full-arch implants are angled to use the bone you have, and routine grafting is included. Your 3D scan at the consultation shows for sure.</span></p></details>
+    <details><summary>Do I really leave with teeth the same day?<span class="faq-plus" aria-hidden="true">+</span></summary><p><span class="ask">Yes, in most cases. You leave with a fixed set of temporary teeth. Your final teeth go in after the implants have healed, about [3–6] months later.</span></p></details>
+    <details><summary>Does it hurt?<span class="faq-plus" aria-hidden="true">+</span></summary><p>You won't feel the surgery itself. Afterward, expect swelling and soreness for several days. Dr. McLelland prescribes medication if you need it — take it exactly as directed.</p></details>
+    <details><summary>What can I eat after surgery?<span class="faq-plus" aria-hidden="true">+</span></summary><p><span class="ask">Soft foods for the first [X] weeks while the implants heal, then you gradually return to a normal diet. Nelva reminds you what's safe at each stage.</span></p></details>
+    <details><summary>How long do the implants last?<span class="faq-plus" aria-hidden="true">+</span></summary><p><span class="ask">With good home care and regular check-ups, implants are designed to last for decades. Your teeth are covered by [warranty terms].</span></p></details>
+    <details><summary>Will insurance help pay for it?<span class="faq-plus" aria-hidden="true">+</span></summary><p><span class="ask">Many dental plans and some medical plans cover part of the treatment. We'll check your benefits for you, and financing can cover the rest.</span></p></details>
+    <details><summary>Do I need someone to drive me?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Yes. Because sedation is used, a responsible adult must drive you to and from your surgery.</p></details>
+    <details><summary>Do I need a referral?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No referral needed. Use the form below or call (509) 822-2774 to book your free consultation directly.</p></details>
+  </div>
+</section>
+
+<!-- Candidacy check + booking -->
+<section id="book" class="book">
+  <div class="wrap">
+    <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:20px">
+      <h2 style="color:#fff;font-size:40px;line-height:1.12">See if Teeth in a Day is right for you.</h2>
+      <p class="lead" style="color:#E3F2FB">Answer three quick questions. Our patient coordinator will call you to set up your free consultation at the office closest to you.</p>
+      <div class="ask-block" style="display:flex;gap:16px;align-items:center;padding:18px;background:#FFF6C2">
+        <a class="q" href="#q16">Q16 · Kali</a>
+        <div style="width:72px;height:72px;border-radius:999px;background:#fff;border:2px dashed var(--ask-line);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--ask-ink);text-align:center;flex:0 0 auto">Kali's photo</div>
+        <div style="color:var(--ink);display:flex;flex-direction:column;gap:2px">
+          <strong style="font-size:17px;color:var(--navy)">Hi, I'm Kali.</strong>
+          <span style="font-size:15px">I'll walk you through every step, from your first call to your final teeth.</span>
+        </div>
+      </div>
+    </div>
+    <form class="quiz" id="quiz" novalidate>
+      <div class="bar" aria-hidden="true"><span id="bar"></span></div>
+      <div class="qstep on" data-step="1">
+        <fieldset><legend>What best describes you?</legend>
+          <label class="opt"><input type="radio" name="situation" value="dentures">I wear dentures</label>
+          <label class="opt"><input type="radio" name="situation" value="failing">My teeth are failing or loose</label>
+          <label class="opt"><input type="radio" name="situation" value="missing">I'm missing several teeth</label>
+          <label class="opt"><input type="radio" name="situation" value="unsure">I'm not sure</label>
+        </fieldset>
+      </div>
+      <div class="qstep" data-step="2">
+        <fieldset><legend>Which teeth would you like replaced?</legend>
+          <label class="opt"><input type="radio" name="arch" value="upper">Top teeth</label>
+          <label class="opt"><input type="radio" name="arch" value="lower">Bottom teeth</label>
+          <label class="opt"><input type="radio" name="arch" value="both">Both</label>
+          <label class="opt"><input type="radio" name="arch" value="unsure">Not sure yet</label>
+        </fieldset>
+      </div>
+      <div class="qstep" data-step="3">
+        <fieldset><legend>Would monthly payments help?</legend>
+          <label class="opt"><input type="radio" name="financing" value="yes">Yes, I'd like to hear about financing</label>
+          <label class="opt"><input type="radio" name="financing" value="maybe">Maybe</label>
+          <label class="opt"><input type="radio" name="financing" value="no">No, I'll pay another way</label>
+        </fieldset>
+      </div>
+      <div class="qstep" data-step="4">
+        <span class="qtitle">Where should Kali reach you?</span>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px">
+          <label class="field">Full name<input type="text" name="name" autocomplete="name" required></label>
+          <label class="field">Phone<input type="tel" name="phone" autocomplete="tel" required></label>
+        </div>
+        <label class="field">Preferred office <a class="q" href="#q18" style="align-self:flex-start;margin:0">Q18 · Kali</a><select name="office"><option>Spokane Valley, WA</option><option>Post Falls, ID</option></select></label>
+        <label style="display:flex;gap:10px;align-items:center;font-size:15px"><input type="checkbox" name="referral" style="width:20px;height:20px">My dentist referred me</label>
+      </div>
+      <div class="quiz-nav" id="quiz-nav">
+        <button type="button" class="back" id="back" style="visibility:hidden">← Back</button>
+        <span style="font-size:14px;color:var(--muted)" id="stepnum">Step 1 of 4</span>
+        <button type="button" class="btn" id="next" style="font-size:16px;padding:14px 22px">Next</button>
+      </div>
+      <div class="thanks" id="thanks">
+        <span style="font-size:40px" aria-hidden="true">✓</span>
+        <span class="qtitle">Thank you — we'll call you soon.</span>
+        <p class="small">Kali will reach out within one business day to book your free consultation. Prefer to talk now? Call (509) 822-2774.</p>
+      </div>
+      <span style="font-size:13px;color:var(--muted);text-align:center" id="fineprint">Free consultation · No obligation · Prefer to talk? Call (509) 822-2774</span>
+    </form>
+  </div>
+</section>
+
+<!-- Locations -->
+<section id="locations" class="wrap" style="padding-top:72px;padding-bottom:72px">
+  <div class="grid g2">
+    <div class="card" style="padding:28px">
+      <span style="font-weight:800;font-size:22px;color:var(--navy)">Spokane Valley, WA</span>
+      <span style="font-size:16px;line-height:1.6;color:var(--body)">507 N Sullivan Rd, Suite 120<br>Spokane Valley, WA 99037</span>
+      <span class="small"><span class="ask">Mon–Fri [hours]</span> <a class="q" href="#q18">Q18 · Kali</a></span>
+      <div style="display:flex;flex-wrap:wrap;gap:16px;padding-top:6px">
+        <a href="tel:5098222774" style="font-weight:600;font-size:16px;padding:10px 0">New patients: (509) 822-2774</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=507+N+Sullivan+Rd+Suite+120+Spokane+Valley+WA+99037" style="font-weight:600;font-size:16px;padding:10px 0">Get directions →</a>
+      </div>
+    </div>
+    <div class="card" style="padding:28px">
+      <span style="font-weight:800;font-size:22px;color:var(--navy)">Post Falls, ID</span>
+      <span style="font-size:16px;line-height:1.6;color:var(--body)">602 N Calgary Ct, Suite 202<br>Post Falls, ID 83854</span>
+      <span class="small"><span class="ask">Mon–Fri [hours]</span> <a class="q" href="#q18">Q18 · Kali</a></span>
+      <div style="display:flex;flex-wrap:wrap;gap:16px;padding-top:6px">
+        <a href="tel:5098222774" style="font-weight:600;font-size:16px;padding:10px 0">New patients: (509) 822-2774</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=602+N+Calgary+Ct+Suite+202+Post+Falls+ID+83854" style="font-weight:600;font-size:16px;padding:10px 0">Get directions →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Questions for the Liberty team (hidden when review notes are off) -->
+<section id="questions">
+  <div class="wrap" style="padding-top:64px;padding-bottom:72px;display:flex;flex-direction:column;gap:24px">
+    <div class="sec-head">
+      <h2>Questions for the Liberty team</h2>
+      <p class="lead" style="color:var(--ink)">Each answer fills a yellow area on the page above. Short answers are fine — I'll write the final copy.</p>
+    </div>
+    <ol>
+      <li id="q1"><span class="qn">Q1</span><span><span class="who-tag">Bryan:</span> Credentials to feature: board certification, dental school and residency, and years in practice.</span></li>
+      <li id="q2"><span class="qn">Q2</span><span><span class="who-tag">Bryan:</span> About how many full-arch / Teeth in a Day cases have you completed? A round number is fine ("500+").</span></li>
+      <li id="q3"><span class="qn">Q3</span><span><span class="who-tag">Bryan:</span> Do most patients leave surgery with fixed temporary teeth the same day? When does that not happen (e.g., not enough bone)?</span></li>
+      <li id="q4"><span class="qn">Q4</span><span><span class="who-tag">Kali:</span> What does the free consultation include — is the 3D CT scan part of it? How long does it take?</span></li>
+      <li id="q5"><span class="qn">Q5</span><span><span class="who-tag">Bryan:</span> Typical healing time before final teeth, and about how many visits in total.</span></li>
+      <li id="q6"><span class="qn">Q6</span><span><span class="who-tag">Kali:</span> Which sedation options are offered for Teeth in a Day?</span></li>
+      <li id="q7"><span class="qn">Q7</span><span><span class="who-tag">Bryan:</span> Should implant patients get Nelva recovery support, as wisdom teeth patients do?</span></li>
+      <li id="q8"><span class="qn">Q8</span><span><span class="who-tag">Kali:</span> Please send the YouTube links to Kathleen's and Donna's videos so we can embed them (the images on the page are temporary screenshots).</span></li>
+      <li id="q9"><span class="qn">Q9</span><span><span class="who-tag">Bryan:</span> Please confirm each row of the comparison table (copied from the current page), and whether we name a specific chain or keep "national implant chains."</span></li>
+      <li id="q10"><span class="qn">Q10</span><span><span class="who-tag">Bryan:</span> Are you comfortable showing a "starting at" price per arch, a monthly payment example, or neither?</span></li>
+      <li id="q11"><span class="qn">Q11</span><span><span class="who-tag">Bryan:</span> What exactly does the flat fee include? Please correct the list.</span></li>
+      <li id="q12"><span class="qn">Q12</span><span><span class="who-tag">Bryan:</span> Warranty terms — what's covered and for how long?</span></li>
+      <li id="q13"><span class="qn">Q13</span><span><span class="who-tag">Bryan:</span> What are the final teeth made of, and does the patient's own dentist make or place them?</span></li>
+      <li id="q14"><span class="qn">Q14</span><span><span class="who-tag">Kali:</span> What should we say about insurance for Teeth in a Day (dental, medical, both)?</span></li>
+      <li id="q15"><span class="qn">Q15</span><span><span class="who-tag">Bryan:</span> Please review the FAQ answers marked in yellow (candidacy with bone loss, same-day teeth, diet after surgery, how long implants last).</span></li>
+      <li id="q16"><span class="qn">Q16</span><span><span class="who-tag">Kali:</span> A friendly photo of you for the booking section, and is it OK to say you'll be the one who calls?</span></li>
+      <li id="q17"><span class="qn">Q17</span><span><span class="who-tag">Kali:</span> Optional: a newer photo of Dr. McLelland with an implant patient. If there isn't one, we'll keep the current consultation photo.</span></li>
+      <li id="q18"><span class="qn">Q18</span><span><span class="who-tag">Kali:</span> Office hours for both locations, and are Teeth in a Day surgeries done at both?</span></li>
+      <li id="q19"><span class="qn">Q19</span><span><span class="who-tag">Bryan:</span> Is the surgery center AAAHC-accredited? The homepage links to AAAHC; if so, we'll show it as a trust badge.</span></li>
+    </ol>
+  </div>
+</section>
+
+<footer style="border-top:1px solid var(--line)">
+  <div class="wrap" style="padding-top:28px;padding-bottom:96px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;font-size:14px;color:var(--muted)">
+    <span style="display:flex;align-items:center;gap:12px"><img src="assets/liberty-oral-surgery-icon.png" alt="" style="width:36px;height:36px;border-radius:8px;display:block"><span style="display:flex;flex-direction:column;line-height:1.35"><span style="color:var(--ink);font-weight:600">Outstanding Skill. Amazing Results.</span><span>© 2026 Liberty Oral Surgery</span></span></span>
+    <div style="display:flex;flex-wrap:wrap;gap:20px">
+      <a href="https://libertyoralsurgery.com/patient-info-spokane-wa-post-falls-id/">Patient forms</a>
+      <a href="https://pay.withcherry.com/liberty-oral--facial-surgery">Explore financing</a>
+      <a href="https://los.hirenelva.com/referral">For referring dentists</a>
+      <a href="https://libertyoralsurgery.com/privacy-policy-spokane-wa-post-falls-id/">Privacy policy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile sticky action bar -->
+<div class="mobile-bar" style="position:sticky;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 12px;gap:10px">
+  <a href="tel:5098222774" style="flex:1 1 0;text-align:center;background:#fff;color:var(--navy);border:1px solid var(--line-2);text-decoration:none;font-weight:600;font-size:16px;padding:14px;border-radius:12px">Call</a>
+  <a href="#book" style="flex:2 1 0;text-align:center;background:var(--btn);color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:14px;border-radius:12px">See if I'm a candidate</a>
+</div>
+
+<button class="review-toggle" id="toggle" type="button">Hide review notes</button>
+
+<script>
+(function(){
+  // Review notes on/off (?clean=1 opens the page without them)
+  var toggle=document.getElementById('toggle');
+  function setClean(on){document.body.classList.toggle('clean',on);toggle.textContent=on?'Show review notes':'Hide review notes';}
+  if(/[?&]clean=1/.test(location.search)) setClean(true);
+  // In review mode, open the FAQ answers that need confirmation so the yellow is visible
+  if(!document.body.classList.contains('clean')) document.querySelectorAll('.faq details').forEach(function(d){ if(d.querySelector('.ask')) d.open=true; });
+  toggle.addEventListener('click',function(){setClean(!document.body.classList.contains('clean'));});
+
+  // Candidacy check
+  var form=document.getElementById('quiz'), steps=form.querySelectorAll('.qstep'), cur=1, total=steps.length;
+  var next=document.getElementById('next'), back=document.getElementById('back'), bar=document.getElementById('bar'), num=document.getElementById('stepnum');
+  function show(n){
+    cur=n;
+    steps.forEach(function(s){s.classList.toggle('on',+s.dataset.step===n);});
+    bar.style.width=(n/total*100)+'%';
+    num.textContent='Step '+n+' of '+total;
+    back.style.visibility=n>1?'visible':'hidden';
+    next.textContent=n===total?'Request my free consultation':'Next';
+  }
+  function answered(n){
+    var s=form.querySelector('.qstep[data-step="'+n+'"]');
+    var radios=s.querySelectorAll('input[type=radio]');
+    if(radios.length) return !!s.querySelector('input[type=radio]:checked');
+    return Array.prototype.every.call(s.querySelectorAll('input[required]'),function(i){return i.value.trim().length>1;});
+  }
+  form.addEventListener('change',function(e){
+    if(e.target.type==='radio' && cur<total) setTimeout(function(){show(cur+1);},180);
+  });
+  next.addEventListener('click',function(){
+    if(!answered(cur)){
+      var s=form.querySelector('.qstep[data-step="'+cur+'"]'), f=s.querySelector('input:not([type=radio]):not([type=checkbox])')||s.querySelector('input');
+      if(f) f.focus();
+      s.animate&&s.animate([{transform:'translateX(0)'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'translateX(0)'}],{duration:240});
+      return;
+    }
+    if(cur<total){show(cur+1);return;}
+    // TODO (implementation): send the answers to Nelva / Sublogic
+    steps.forEach(function(s){s.classList.remove('on');});
+    document.getElementById('quiz-nav').style.display='none';
+    document.getElementById('fineprint').style.display='none';
+    bar.style.width='100%';
+    document.getElementById('thanks').classList.add('on');
+  });
+  back.addEventListener('click',function(){if(cur>1) show(cur-1);});
+
+  // "Is this you?" cards pre-answer step 1 and jump to the form
+  document.querySelectorAll('.who').forEach(function(card){
+    card.addEventListener('click',function(){
+      var r=form.querySelector('input[name=situation][value="'+card.dataset.pick+'"]');
+      if(r){r.checked=true;show(2);}
+      document.getElementById('book').scrollIntoView({behavior:'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
