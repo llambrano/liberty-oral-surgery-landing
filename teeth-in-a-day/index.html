@@ -146,6 +146,42 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
 #questions .qn{flex:0 0 auto;background:var(--ask-line);color:#3D2C00;font-weight:800;font-size:12px;border-radius:999px;padding:3px 8px;height:fit-content}
 #questions .who-tag{font-weight:700;color:var(--ask-ink)}
 
+
+/* ---------- Conversion hero ---------- */
+.hero .wrap.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-areas:"head form" "extra form";gap:20px 56px;align-items:start;padding-top:48px;padding-bottom:56px}
+.hero-head{grid-area:head;display:flex;flex-direction:column;gap:18px}
+.hero-extra{grid-area:extra;display:flex;flex-direction:column;gap:18px}
+.hero-form{grid-area:form;scroll-margin-top:96px}
+.hero h1{font-size:46px}
+.hero-form .quiz{box-shadow:0 18px 48px rgba(15,42,68,.14);border:1px solid var(--line)}
+.benefits{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:17px;color:var(--body)}
+.benefits li{display:flex;gap:10px;align-items:flex-start}
+.benefits svg{flex:0 0 18px;margin-top:4px}
+.avatar{width:52px;height:52px;border-radius:999px;object-fit:cover;object-position:72% 28%;border:3px solid #fff;box-shadow:0 2px 8px rgba(15,42,68,.18)}
+.incl-mini{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:14px;color:var(--body);border-top:1px solid var(--line);padding-top:14px}
+.incl-mini > span:first-child{grid-column:1/-1}
+.ferr{display:none;color:#B42318;font-size:13px;font-weight:600}
+.field.bad input{border-color:#B42318;box-shadow:0 0 0 3px rgba(180,35,24,.12)}
+.field.bad .ferr{display:block}
+.err-summary{border-radius:10px;padding:10px 14px;font-size:15px;font-weight:600}
+.err-summary.amber{background:#FFF4E5;color:#8A4B00;border:1px solid #F5B85B}
+.err-summary.red{background:#FDECEA;color:#B42318;border:1px solid #F3A59D}
+.opt{min-height:52px}
+@media (max-width:900px){
+  .hero .wrap.hero-grid{grid-template-columns:1fr;grid-template-areas:"head" "form" "extra";padding-top:28px;gap:22px}
+  .hero h1{font-size:34px}
+  .hero-head .lead{font-size:16px}
+}
+
+@media (max-width:600px){
+  .hero .wrap.hero-grid{padding-top:18px}
+  .hero-head{gap:10px}
+  .hero-head .chip{display:none}
+  .hero h1{font-size:27px !important;line-height:1.15}
+  header.top .wrap{padding-top:8px;padding-bottom:8px}
+  header.top img{height:40px !important}
+  .hero-form .quiz{padding:20px}
+}
 .mobile-bar{display:none}
 @media (max-width:720px){
   .desk-nav,.head-cta{display:none !important}
@@ -186,34 +222,86 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
   </div>
 </header>
 
-<!-- Hero -->
+<!-- Hero: headline + candidacy check above the fold -->
 <section id="top" class="hero">
-  <div class="wrap">
-    <div class="hero-copy">
+  <div class="wrap hero-grid">
+    <div class="hero-head">
       <span class="chip">Teeth in a Day · Full-arch dental implants</span>
       <h1>Failing teeth or loose dentures in the morning. <strong>A fixed, natural-looking smile by the afternoon.</strong></h1>
-      <p class="lead" style="max-width:580px">Dr. Bryan McLelland, <span class="ask">board-certified oral and maxillofacial surgeon with [XX] years in practice</span><a class="q" href="#q1">Q1 · Bryan</a>, replaces a full arch of teeth with implants and <span class="ask">fixed temporary teeth on the same day</span><a class="q" href="#q3">Q3 · Bryan</a> — in Spokane Valley and Post Falls, for one flat fee.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:12px">
-        <a class="btn" href="#book">See if I'm a candidate</a>
-        <a class="btn-ghost" href="tel:5098222774">Call (509) 822-2774</a>
-      </div>
-      <div class="proof">
-        <span style="display:flex;align-items:center;gap:10px"><span class="stars" style="font-size:20px" aria-hidden="true">★★★★★</span><span><strong>1,051</strong> Google reviews · 4.8 Spokane Valley · 4.9 Post Falls</span></span>
-        <span class="sep" aria-hidden="true"></span>
-        <span><span class="ask"><strong>[###]</strong> full-arch cases completed</span><a class="q" href="#q2">Q2 · Bryan</a></span>
-      </div>
     </div>
-    <div class="hero-side">
-      <img src="assets/teeth-in-a-day-senior-patient.jpg" alt="Smiling senior patient in the dental chair with a Liberty Oral Surgery team member" style="width:100%;height:340px;object-fit:cover;object-position:52% 25%;border-radius:20px;display:block">
-      <div class="incl">
-        <span style="font-weight:700;font-size:17px;color:var(--navy)">Your free consultation includes <a class="q" href="#q4">Q4 · Kali</a></span>
-        <div class="incl-grid">
+    <div class="hero-extra">
+      <p class="lead" style="max-width:560px">Dr. Bryan McLelland, <span class="ask">board-certified oral and maxillofacial surgeon with [XX] years in practice</span><a class="q" href="#q1">Q1 · Bryan</a>, replaces a full arch of teeth with implants and <span class="ask">fixed temporary teeth on the same day</span><a class="q" href="#q3">Q3 · Bryan</a> — in Spokane Valley and Post Falls.</p>
+      <ul class="benefits">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><strong>Fixed teeth, not dentures</strong> — nothing to take out at night</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><strong>One surgeon, one flat fee</strong>, in writing before anything is scheduled</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><strong>Monthly payments</strong> — see your options with no hard credit check</span></li>
+      </ul>
+      <div class="proof">
+        <img src="assets/teeth-in-a-day-senior-patient.jpg" alt="" class="avatar">
+        <span style="display:flex;flex-direction:column;gap:2px"><span><span class="stars" aria-hidden="true">★★★★★</span> <strong>4.8 / 4.9</strong> on Google</span><span class="small" style="font-size:14px">1,051 reviews · <span class="ask">[###] full-arch cases</span><a class="q" href="#q2">Q2 · Bryan</a></span></span>
+      </div>
+      <p class="small hero-call">Prefer to talk? <a href="tel:5098222774" style="font-weight:700">Call (509) 822-2774</a></p>
+    </div>
+    <div class="hero-form" id="book">
+      <form class="quiz" id="quiz" novalidate aria-labelledby="quiz-title">
+        <div style="display:flex;flex-direction:column;gap:4px">
+          <span id="quiz-title" style="font-weight:800;font-size:22px;color:var(--navy);line-height:1.2">See if you're a candidate</span>
+          <span class="small" style="font-size:14px">Free consultation · 4 quick taps</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--muted)"><span id="stepnum" aria-live="polite">Step 1 of 4</span><span id="stepleft">3 steps left</span></div>
+          <div class="bar" aria-hidden="true"><span id="bar"></span></div>
+        </div>
+        <div class="qstep on" data-step="1">
+          <fieldset><legend>What best describes you?</legend>
+            <label class="opt"><input type="radio" name="situation" value="dentures">I wear dentures</label>
+            <label class="opt"><input type="radio" name="situation" value="failing">My teeth are failing or loose</label>
+            <label class="opt"><input type="radio" name="situation" value="missing">I'm missing several teeth</label>
+            <label class="opt"><input type="radio" name="situation" value="unsure">I'm not sure</label>
+          </fieldset>
+        </div>
+        <div class="qstep" data-step="2">
+          <fieldset><legend>Which teeth would you like replaced?</legend>
+            <label class="opt"><input type="radio" name="arch" value="upper">Top teeth</label>
+            <label class="opt"><input type="radio" name="arch" value="lower">Bottom teeth</label>
+            <label class="opt"><input type="radio" name="arch" value="both">Both</label>
+            <label class="opt"><input type="radio" name="arch" value="unsure">Not sure yet</label>
+          </fieldset>
+        </div>
+        <div class="qstep" data-step="3">
+          <fieldset><legend>Would monthly payments help?</legend>
+            <label class="opt"><input type="radio" name="financing" value="yes">Yes, tell me about financing</label>
+            <label class="opt"><input type="radio" name="financing" value="maybe">Maybe</label>
+            <label class="opt"><input type="radio" name="financing" value="no">No, I'll pay another way</label>
+          </fieldset>
+        </div>
+        <div class="qstep" data-step="4">
+          <span class="qtitle" tabindex="-1">Where should we call you?</span>
+          <div class="err-summary" id="err" role="alert" hidden></div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px">
+            <label class="field">First name<input type="text" name="first_name" autocomplete="given-name" required aria-describedby="e-first"><span class="ferr" id="e-first">Please add your first name.</span></label>
+            <label class="field">Phone<input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="(509) 555-0123" maxlength="14" required aria-describedby="e-phone"><span class="ferr" id="e-phone">Please add a 10-digit phone number.</span></label>
+          </div>
+          <label class="field">Closest office <a class="q" href="#q18" style="align-self:flex-start;margin:0">Q18 · Kali</a><select name="office"><option>Spokane Valley, WA</option><option>Post Falls, ID</option></select></label>
+          <label style="display:flex;gap:10px;align-items:center;font-size:15px;min-height:44px"><input type="checkbox" name="referral" style="width:20px;height:20px">My dentist referred me</label>
+        </div>
+        <div class="quiz-nav" id="quiz-nav">
+          <button type="button" class="back" id="back" style="visibility:hidden">← Back</button>
+          <button type="button" class="btn" id="next" style="font-size:16px;padding:14px 22px">Next</button>
+        </div>
+        <div class="thanks" id="thanks" tabindex="-1">
+          <span style="font-size:40px;color:var(--btn)" aria-hidden="true">✓</span>
+          <span class="qtitle" id="thanks-title">Thank you — we'll call you soon.</span>
+          <p class="small">Our patient coordinator will call within one business day to book your free consultation. Prefer to talk now? <a href="tel:5098222774">Call (509) 822-2774</a>.</p>
+        </div>
+        <div class="incl-mini" id="fineprint">
+          <span style="font-weight:700;color:var(--navy)">Your free consultation includes <a class="q" href="#q4">Q4 · Kali</a></span>
           <span class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Exam with Dr. McLelland</span>
           <span class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span class="ask">3D CT scan of your jaw</span></span>
           <span class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Whether you're a candidate</span>
           <span class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C6FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>One flat price, in writing</span>
         </div>
-      </div>
+      </form>
     </div>
   </div>
 </section>
@@ -475,71 +563,32 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
     <details><summary>How long do the implants last?<span class="faq-plus" aria-hidden="true">+</span></summary><p><span class="ask">With good home care and regular check-ups, implants are designed to last for decades. Your teeth are covered by [warranty terms].</span></p></details>
     <details><summary>Will insurance help pay for it?<span class="faq-plus" aria-hidden="true">+</span></summary><p><span class="ask">Many dental plans and some medical plans cover part of the treatment. We'll check your benefits for you, and financing can cover the rest.</span></p></details>
     <details><summary>Do I need someone to drive me?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Yes. Because sedation is used, a responsible adult must drive you to and from your surgery.</p></details>
-    <details><summary>Do I need a referral?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No referral needed. Use the form below or call (509) 822-2774 to book your free consultation directly.</p></details>
+    <details><summary>Do I need a referral?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No referral needed. Use the candidacy check at the top of this page or call (509) 822-2774 to book your free consultation directly.</p></details>
   </div>
 </section>
 
-<!-- Candidacy check + booking -->
-<section id="book" class="book">
-  <div class="wrap">
-    <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:20px">
-      <h2 style="color:#fff;font-size:40px;line-height:1.12">See if Teeth in a Day is right for you.</h2>
-      <p class="lead" style="color:#E3F2FB">Answer three quick questions. Our patient coordinator will call you to set up your free consultation at the office closest to you.</p>
+<!-- Closing call to action -->
+<section id="start" class="book">
+  <div class="wrap" style="align-items:center">
+    <div style="flex:1 1 420px;min-width:0">
+      <img src="assets/teeth-in-a-day-senior-patient.jpg" alt="Smiling senior patient in the dental chair with a Liberty Oral Surgery team member" style="width:100%;height:360px;object-fit:cover;object-position:50% 30%;border-radius:20px;display:block">
+    </div>
+    <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:20px">
+      <h2 style="color:#fff;font-size:40px;line-height:1.12">Ready for teeth you don't have to take out?</h2>
+      <p class="lead" style="color:#E3F2FB">Answer four quick questions. We'll call you to set up a free consultation at the office closest to you.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+        <a class="btn to-form" href="#book" style="background:#fff;color:var(--btn)">See if I'm a candidate</a>
+        <a href="tel:5098222774" style="color:#fff;font-weight:700;padding:14px 4px">or call (509) 822-2774</a>
+      </div>
       <div class="ask-block" style="display:flex;gap:16px;align-items:center;padding:18px;background:#FFF6C2">
         <a class="q" href="#q16">Q16 · Kali</a>
-        <div style="width:72px;height:72px;border-radius:999px;background:#fff;border:2px dashed var(--ask-line);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--ask-ink);text-align:center;flex:0 0 auto">Kali's photo</div>
+        <div style="width:64px;height:64px;border-radius:999px;background:#fff;border:2px dashed var(--ask-line);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--ask-ink);text-align:center;flex:0 0 auto">Kali's photo</div>
         <div style="color:var(--ink);display:flex;flex-direction:column;gap:2px">
           <strong style="font-size:17px;color:var(--navy)">Hi, I'm Kali.</strong>
           <span style="font-size:15px">I'll walk you through every step, from your first call to your final teeth.</span>
         </div>
       </div>
     </div>
-    <form class="quiz" id="quiz" novalidate>
-      <div class="bar" aria-hidden="true"><span id="bar"></span></div>
-      <div class="qstep on" data-step="1">
-        <fieldset><legend>What best describes you?</legend>
-          <label class="opt"><input type="radio" name="situation" value="dentures">I wear dentures</label>
-          <label class="opt"><input type="radio" name="situation" value="failing">My teeth are failing or loose</label>
-          <label class="opt"><input type="radio" name="situation" value="missing">I'm missing several teeth</label>
-          <label class="opt"><input type="radio" name="situation" value="unsure">I'm not sure</label>
-        </fieldset>
-      </div>
-      <div class="qstep" data-step="2">
-        <fieldset><legend>Which teeth would you like replaced?</legend>
-          <label class="opt"><input type="radio" name="arch" value="upper">Top teeth</label>
-          <label class="opt"><input type="radio" name="arch" value="lower">Bottom teeth</label>
-          <label class="opt"><input type="radio" name="arch" value="both">Both</label>
-          <label class="opt"><input type="radio" name="arch" value="unsure">Not sure yet</label>
-        </fieldset>
-      </div>
-      <div class="qstep" data-step="3">
-        <fieldset><legend>Would monthly payments help?</legend>
-          <label class="opt"><input type="radio" name="financing" value="yes">Yes, I'd like to hear about financing</label>
-          <label class="opt"><input type="radio" name="financing" value="maybe">Maybe</label>
-          <label class="opt"><input type="radio" name="financing" value="no">No, I'll pay another way</label>
-        </fieldset>
-      </div>
-      <div class="qstep" data-step="4">
-        <span class="qtitle">Where should Kali reach you?</span>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px">
-          <label class="field">Full name<input type="text" name="name" autocomplete="name" required></label>
-          <label class="field">Phone<input type="tel" name="phone" autocomplete="tel" required></label>
-        </div>
-        <label class="field">Preferred office <a class="q" href="#q18" style="align-self:flex-start;margin:0">Q18 · Kali</a><select name="office"><option>Spokane Valley, WA</option><option>Post Falls, ID</option></select></label>
-        <label style="display:flex;gap:10px;align-items:center;font-size:15px"><input type="checkbox" name="referral" style="width:20px;height:20px">My dentist referred me</label>
-      </div>
-      <div class="quiz-nav" id="quiz-nav">
-        <button type="button" class="back" id="back" style="visibility:hidden">← Back</button>
-        <span style="font-size:14px;color:var(--muted)" id="stepnum">Step 1 of 4</span>
-        <button type="button" class="btn" id="next" style="font-size:16px;padding:14px 22px">Next</button>
-      </div>
-      <div class="thanks" id="thanks">
-        <span style="font-size:40px" aria-hidden="true">✓</span>
-        <span class="qtitle">Thank you — we'll call you soon.</span>
-        <p class="small">Kali will reach out within one business day to book your free consultation. Prefer to talk now? Call (509) 822-2774.</p>
-      </div>
-      <span style="font-size:13px;color:var(--muted);text-align:center" id="fineprint">Free consultation · No obligation · Prefer to talk? Call (509) 822-2774</span>
-    </form>
   </div>
 </section>
 
@@ -611,7 +660,7 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
 </footer>
 
 <!-- Mobile sticky action bar -->
-<div class="mobile-bar" style="position:sticky;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 12px;gap:10px">
+<div class="mobile-bar" id="mbar" style="transition:transform .2s;position:sticky;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 12px;gap:10px">
   <a href="tel:5098222774" style="flex:1 1 0;text-align:center;background:#fff;color:var(--navy);border:1px solid var(--line-2);text-decoration:none;font-weight:600;font-size:16px;padding:14px;border-radius:12px">Call</a>
   <a href="#book" style="flex:2 1 0;text-align:center;background:var(--btn);color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:14px;border-radius:12px">See if I'm a candidate</a>
 </div>
@@ -629,50 +678,95 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
   toggle.addEventListener('click',function(){setClean(!document.body.classList.contains('clean'));});
 
   // Candidacy check
-  var form=document.getElementById('quiz'), steps=form.querySelectorAll('.qstep'), cur=1, total=steps.length;
-  var next=document.getElementById('next'), back=document.getElementById('back'), bar=document.getElementById('bar'), num=document.getElementById('stepnum');
+  var form=document.getElementById('quiz'), steps=form.querySelectorAll('.qstep'), cur=1, total=steps.length, tries=0;
+  var next=document.getElementById('next'), back=document.getElementById('back'), bar=document.getElementById('bar'), num=document.getElementById('stepnum'), left=document.getElementById('stepleft');
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   function show(n){
-    cur=n;
+    cur=n; tries=0;
     steps.forEach(function(s){s.classList.toggle('on',+s.dataset.step===n);});
-    bar.style.width=(n/total*100)+'%';
+    bar.style.width=(15+(n-1)/total*85)+'%';            // starts partly filled
     num.textContent='Step '+n+' of '+total;
+    left.textContent=n===total?'Last step':(total-n)+(total-n===1?' step left':' steps left');
     back.style.visibility=n>1?'visible':'hidden';
     next.textContent=n===total?'Request my free consultation':'Next';
+    if(n===total){var t=form.querySelector('.qstep[data-step="4"] .qtitle'); t&&t.focus({preventScroll:true});}
   }
-  function answered(n){
-    var s=form.querySelector('.qstep[data-step="'+n+'"]');
-    var radios=s.querySelectorAll('input[type=radio]');
-    if(radios.length) return !!s.querySelector('input[type=radio]:checked');
-    return Array.prototype.every.call(s.querySelectorAll('input[required]'),function(i){return i.value.trim().length>1;});
+  show(1);
+  // Phone: (509) 555-0123 as you type
+  var phone=form.querySelector('input[name=phone]');
+  phone.addEventListener('input',function(){
+    var d=phone.value.replace(/\D/g,'').replace(/^1/,'').slice(0,10), o=d;
+    if(d.length>6) o='('+d.slice(0,3)+') '+d.slice(3,6)+'-'+d.slice(6);
+    else if(d.length>3) o='('+d.slice(0,3)+') '+d.slice(3);
+    else if(d.length) o='('+d;
+    phone.value=o; if(d.length===10) phone.closest('.field').classList.remove('bad');
+  });
+  form.querySelector('input[name=first_name]').addEventListener('input',function(e){ if(e.target.value.trim()) e.target.closest('.field').classList.remove('bad'); });
+  function radiosOk(n){ return !!form.querySelector('.qstep[data-step="'+n+'"] input[type=radio]:checked'); }
+  function contactErrors(){
+    var bad=[], fn=form.querySelector('input[name=first_name]');
+    if(!fn.value.trim()) bad.push(fn);
+    if(phone.value.replace(/\D/g,'').length!==10) bad.push(phone);
+    form.querySelectorAll('.qstep[data-step="4"] .field').forEach(function(f){f.classList.remove('bad');});
+    bad.forEach(function(i){i.closest('.field').classList.add('bad');});
+    return bad;
   }
   form.addEventListener('change',function(e){
-    if(e.target.type==='radio' && cur<total) setTimeout(function(){show(cur+1);},180);
+    if(e.target.type==='radio' && cur<total) setTimeout(function(){show(cur+1);},reduce?0:220);
   });
   next.addEventListener('click',function(){
-    if(!answered(cur)){
-      var s=form.querySelector('.qstep[data-step="'+cur+'"]'), f=s.querySelector('input:not([type=radio]):not([type=checkbox])')||s.querySelector('input');
-      if(f) f.focus();
-      s.animate&&s.animate([{transform:'translateX(0)'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'translateX(0)'}],{duration:240});
+    if(cur<total){
+      if(!radiosOk(cur)){
+        var s=form.querySelector('.qstep[data-step="'+cur+'"]');
+        s.querySelector('input').focus();
+        s.animate&&!reduce&&s.animate([{transform:'translateX(0)'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'translateX(0)'}],{duration:240});
+        return;
+      }
+      show(cur+1); return;
+    }
+    var bad=contactErrors(), err=document.getElementById('err');
+    if(bad.length){
+      tries++;
+      err.hidden=false;
+      err.className='err-summary '+(tries>1?'red':'amber');
+      err.textContent=tries>1?'Please fill in the highlighted '+(bad.length>1?'fields':'field')+' so we can call you.':'Almost there. '+(bad.length>1?'2 fields still need':'1 field still needs')+' an answer.';
+      bad[0].focus();
       return;
     }
-    if(cur<total){show(cur+1);return;}
-    // TODO (implementation): send the answers to Nelva / Sublogic
+    err.hidden=true;
+    var data={form:'teeth-in-a-day-candidacy',version:1,submitted_at:new Date().toISOString()};
+    new FormData(form).forEach(function(v,k){data[k]=v;});
+    // TODO (implementation): POST `data` to Nelva / Sublogic
+    if(/[?&]debug=1/.test(location.search)) console.log(data);
+    var first=data.first_name.trim().split(' ')[0];
+    document.getElementById('thanks-title').textContent='Thank you, '+first+' — we\'ll call you soon.';
     steps.forEach(function(s){s.classList.remove('on');});
     document.getElementById('quiz-nav').style.display='none';
     document.getElementById('fineprint').style.display='none';
-    bar.style.width='100%';
-    document.getElementById('thanks').classList.add('on');
+    num.textContent='Done'; left.textContent=''; bar.style.width='100%';
+    var t=document.getElementById('thanks'); t.classList.add('on'); t.focus();
   });
   back.addEventListener('click',function(){if(cur>1) show(cur-1);});
 
+  function toForm(){
+    document.getElementById('book').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+    setTimeout(function(){ var i=form.querySelector('.qstep.on input'); i&&i.focus({preventScroll:true}); },reduce?0:500);
+  }
   // "Is this you?" cards pre-answer step 1 and jump to the form
   document.querySelectorAll('.who').forEach(function(card){
     card.addEventListener('click',function(){
       var r=form.querySelector('input[name=situation][value="'+card.dataset.pick+'"]');
       if(r){r.checked=true;show(2);}
-      document.getElementById('book').scrollIntoView({behavior:'smooth'});
+      toForm();
     });
   });
+  document.querySelectorAll('a[href="#book"]').forEach(function(l){ l.addEventListener('click',function(e){e.preventDefault();toForm();}); });
+
+  // Hide the sticky mobile bar while the form itself is on screen
+  if('IntersectionObserver' in window){
+    var mbar=document.getElementById('mbar');
+    new IntersectionObserver(function(es){ es.forEach(function(e){ mbar.style.transform=e.isIntersecting?'translateY(110%)':''; }); },{threshold:.15}).observe(document.getElementById('book'));
+  }
 })();
 </script>
 </body>
