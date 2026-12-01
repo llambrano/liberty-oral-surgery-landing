@@ -59,6 +59,7 @@ body.clean .ask{background:none;box-shadow:none;border-bottom:0}
 body.clean .ask-block{background:var(--tint);border:2px dashed var(--line-2)}
 body.clean .q, body.clean .review-banner, body.clean #questions{display:none}
 body.clean .ph{color:var(--muted)}
+body.clean .dark .ask{color:#fff !important}
 
 /* ---------- Header ---------- */
 header.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);border-top:4px solid var(--brand)}
@@ -184,6 +185,17 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
   .hero .proof{flex-wrap:nowrap;gap:12px}
   .avatar{width:112px !important;height:64px !important}
 }
+
+/* ---------- Click-to-play videos ---------- */
+.yt{position:relative;display:block;width:100%;padding:0;border:0;background:#0B1B2A;cursor:pointer;font:inherit;text-align:left;overflow:hidden}
+.yt-169{aspect-ratio:16/9;border-radius:14px}
+.yt-169 img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.yt:hover img{transform:scale(1.03)}
+.yt-pill{position:absolute;left:16px;bottom:16px;background:#fff;color:var(--navy);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px}
+.yt-play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:999px;background:rgba(255,255,255,.92);box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.yt-play::after{content:"";position:absolute;left:26px;top:20px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent var(--btn)}
+.yt iframe{border:0;width:100%;height:100%;display:block}
+.yt:focus-visible{outline:3px solid #7CC8EE;outline-offset:2px}
 .mobile-bar{display:none}
 @media (max-width:720px){
   .desk-nav,.head-cta{display:none !important}
@@ -405,11 +417,10 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
     </div>
     <div class="grid g2">
       <figure style="margin:0;background:var(--navy-2);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;position:relative">
-        <a href="#q8" style="position:relative;display:block" aria-label="Watch Kathleen's story">
+        <button type="button" class="yt" data-yt="_tuK19ncOtY" aria-label="Play Kathleen's story (video)">
           <img src="assets/kathleen-before-after.jpg" alt="Kathleen before and after Teeth in a Day" style="width:100%;height:300px;object-fit:cover;display:block">
-          <span style="position:absolute;left:16px;bottom:16px;background:#fff;color:var(--navy);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px">▶ Watch Kathleen's story</span>
-        </a>
-        <a class="q" href="#q8" style="position:absolute;top:12px;right:12px;margin:0">Q8 · Kali · video link</a>
+          <span class="yt-pill">▶ Watch Kathleen's story</span>
+        </button>
         <div style="padding:24px;display:flex;flex-direction:column;gap:12px">
           <span class="stars" aria-hidden="true">★★★★★</span>
           <blockquote style="margin:0;font-size:18px;line-height:1.55">"I've always been petrified of dentists… The implants were really a piece of cake. It's like having your own teeth. I can eat an apple now."</blockquote>
@@ -417,17 +428,40 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
         </div>
       </figure>
       <figure style="margin:0;background:var(--navy-2);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;position:relative">
-        <a href="#q8" style="position:relative;display:block" aria-label="Watch Donna's story">
-          <img src="assets/donna-testimonial.jpg" alt="Donna, a retired dentist, at the Liberty office" style="width:100%;height:300px;object-fit:cover;object-position:50% 30%;display:block">
-          <span style="position:absolute;left:16px;bottom:16px;background:#fff;color:var(--navy);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px">▶ Watch Donna's story</span>
-        </a>
-        <a class="q" href="#q8" style="position:absolute;top:12px;right:12px;margin:0">Q8 · Kali · video link</a>
+        <img src="assets/donna-testimonial.jpg" alt="Donna, a retired dentist, at the Liberty office" style="width:100%;height:300px;object-fit:cover;object-position:50% 30%;display:block">
+        <a class="q" href="#q8" style="position:absolute;top:12px;right:12px;margin:0">Q8 · Kali · Donna's video link</a>
         <div style="padding:24px;display:flex;flex-direction:column;gap:12px">
           <span class="stars" aria-hidden="true">★★★★★</span>
           <blockquote style="margin:0;font-size:18px;line-height:1.55">"I'm a retired dentist. When I needed implants, who would I trust? Dr. McLelland. If you want someone a dentist would go to, I highly recommend him."</blockquote>
           <figcaption style="font-size:14px;color:#BEE3F6"><strong style="color:#fff">Donna</strong> · Retired dentist · Referred patients for ~20 years</figcaption>
         </div>
       </figure>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <h3 style="color:#fff;font-size:22px">More Liberty patients, in their own words</h3>
+      <div class="grid g3">
+      <figure style="margin:0;display:flex;flex-direction:column;gap:10px">
+        <button type="button" class="yt yt-169" data-yt="qZQ1opq9LSw" aria-label="Play video: Dentures would never fit right, it was driving me crazy">
+          <img src="https://img.youtube.com/vi/qZQ1opq9LSw/hqdefault.jpg" alt="" loading="lazy">
+          <span class="yt-play" aria-hidden="true"></span>
+        </button>
+        <figcaption style="font-size:16px;line-height:1.45;color:#fff;font-weight:600">“Dentures would never fit right, it was driving me crazy”<span style="display:block;font-weight:400;font-size:14px;color:#BEE3F6;margin-top:2px">Liberty implant patient</span></figcaption>
+      </figure>
+      <figure style="margin:0;display:flex;flex-direction:column;gap:10px">
+        <button type="button" class="yt yt-169" data-yt="YXUmwB4Cu3c" aria-label="Play video: I was miserable and getting sicker because of my teeth">
+          <img src="https://img.youtube.com/vi/YXUmwB4Cu3c/hqdefault.jpg" alt="" loading="lazy">
+          <span class="yt-play" aria-hidden="true"></span>
+        </button>
+        <figcaption style="font-size:16px;line-height:1.45;color:#fff;font-weight:600">“I was miserable and getting sicker because of my teeth”<span style="display:block;font-weight:400;font-size:14px;color:#BEE3F6;margin-top:2px">Liberty implant patient</span></figcaption>
+      </figure>
+      <figure style="margin:0;display:flex;flex-direction:column;gap:10px">
+        <button type="button" class="yt yt-169" data-yt="TeSi5Oqk1hk" aria-label="Play video: My life has never been this stable thanks to my new smile">
+          <img src="https://img.youtube.com/vi/TeSi5Oqk1hk/hqdefault.jpg" alt="" loading="lazy">
+          <span class="yt-play" aria-hidden="true"></span>
+        </button>
+        <figcaption style="font-size:16px;line-height:1.45;color:#fff;font-weight:600">“My life has never been this stable thanks to my new smile”<span style="display:block;font-weight:400;font-size:14px;color:#BEE3F6;margin-top:2px">Liberty implant patient</span></figcaption>
+      </figure>
+      </div>
     </div>
     <div class="grid g3">
       <figure style="margin:0;background:#fff;color:var(--ink);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px">
@@ -633,7 +667,7 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
       <li id="q5"><span class="qn">Q5</span><span><span class="who-tag">Bryan:</span> Typical healing time before final teeth, and about how many visits in total.</span></li>
       <li id="q6"><span class="qn">Q6</span><span><span class="who-tag">Kali:</span> Which sedation options are offered for Teeth in a Day?</span></li>
       <li id="q7"><span class="qn">Q7</span><span><span class="who-tag">Bryan:</span> Should implant patients get Nelva recovery support, as wisdom teeth patients do?</span></li>
-      <li id="q8"><span class="qn">Q8</span><span><span class="who-tag">Kali:</span> Please send the YouTube links to Kathleen's and Donna's videos so we can embed them (the images on the page are temporary screenshots).</span></li>
+      <li id="q8"><span class="qn">Q8</span><span><span class="who-tag">Kali:</span> Please send the link to Donna's video. It isn't on Liberty's YouTube channel; Kathleen's video and three other patient videos from the channel are now embedded.</span></li>
       <li id="q9"><span class="qn">Q9</span><span><span class="who-tag">Bryan:</span> Please confirm each row of the comparison table (copied from the current page), and whether we name a specific chain or keep "national implant chains."</span></li>
       <li id="q10"><span class="qn">Q10</span><span><span class="who-tag">Bryan:</span> Are you comfortable showing a "starting at" price per arch, a monthly payment example, or neither?</span></li>
       <li id="q11"><span class="qn">Q11</span><span><span class="who-tag">Bryan:</span> What exactly does the flat fee include? Please correct the list.</span></li>
@@ -769,6 +803,17 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
     var mbar=document.getElementById('mbar');
     new IntersectionObserver(function(es){ es.forEach(function(e){ mbar.style.transform=e.isIntersecting?'translateY(110%)':''; }); },{threshold:.15}).observe(document.getElementById('book'));
   }
+
+  // Click-to-play YouTube: loads the player only when someone taps
+  document.querySelectorAll('.yt[data-yt]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var h=b.offsetHeight, f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&modestbranding=1';
+      f.title=b.getAttribute('aria-label'); f.allow='autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen=true;
+      var w=document.createElement('div'); w.className=b.className; w.style.height=h+'px'; w.appendChild(f);
+      b.replaceWith(w);
+    });
+  });
 })();
 </script>
 </body>
