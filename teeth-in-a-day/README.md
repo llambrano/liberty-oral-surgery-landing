@@ -15,7 +15,7 @@ Open `index.html` in a browser. Single static page, no build step.
 - `assets/kathleen-before-after.jpg`, `assets/donna-testimonial.jpg`, `assets/implants-video-poster.jpg` — temporary frames taken from the current page; replace with the original images or YouTube embeds (Q8)
 
 ## Before launch
-- Answer Q1–Q19 and remove the review banner, tags, question list and toggle
+- Answer Q1–Q18 and remove the review banner, tags, question list and toggle
 - Wire the candidacy form to Nelva / Sublogic (see `TODO` in the script)
 - Phone: (509) 822-2774 (new-patient line, confirmed by Kali)
 - Review figures (Nov 19, 2026): 1,051 Google reviews, 4.8 Spokane Valley / 4.9 Post Falls. Nov 24, 2026 pull: 71 reviews mention implants or dentures; quotes from Shanna S., Mike A. and Mick W. (public Google reviews). Refresh by hand about every 6 months
