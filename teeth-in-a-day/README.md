@@ -15,8 +15,8 @@ Open `index.html` in a browser. Single static page, no build step.
 - `assets/kathleen-before-after.jpg`, `assets/donna-testimonial.jpg`, `assets/implants-video-poster.jpg` — temporary frames taken from the current page; replace with the original images or YouTube embeds (Q8)
 
 ## Before launch
-- Answer Q1–Q18 and remove the review banner, tags, question list and toggle
+- Answer Q1–Q17 and remove the review banner, tags, question list and toggle
 - Wire the candidacy form to Nelva / Sublogic (see `TODO` in the script)
 - Phone: (509) 822-2774 (new-patient line, confirmed by Kali)
-- Review figures (Nov 19, 2026): 1,051 Google reviews, 4.8 Spokane Valley / 4.9 Post Falls. Nov 24, 2026 pull: 71 reviews mention implants or dentures; quotes from Shanna S., Mike A. and Mick W. (public Google reviews). Refresh by hand about every 6 months
+- Review figures (Nov 19, 2026): 1,051 Google reviews, 4.8 Spokane Valley / 4.9 Post Falls. Nov 24, 2026 pull: 71 reviews mention implants or dentures; quotes from Shanna S., Mike A. and Kathleen T. (public Google reviews, all full-arch). Videos: 4 Liberty YouTube patient stories checked against their transcripts as full-arch / All-on-4 / Teeth in a Day (Dec 1, 2026). Refresh by hand about every 6 months
 - Decide on indexing: the current page is set to noindex (fine for paid ads only)
