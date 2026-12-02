@@ -199,6 +199,8 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
 .yt-play::after{content:"";position:absolute;left:26px;top:20px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent var(--btn)}
 .yt iframe{border:0;width:100%;height:100%;display:block}
 .yt:focus-visible{outline:3px solid #7CC8EE;outline-offset:2px}
+.stories{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}
+@media (max-width:700px){.stories{grid-template-columns:1fr}}
 .mobile-bar{display:none}
 @media (max-width:720px){
   .desk-nav,.head-cta{display:none !important}
@@ -418,42 +420,30 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
       <h2>From loose dentures to teeth that stay put</h2>
       <p class="lead">Liberty patients who had a full arch replaced with implants, in their own words. Tap to watch.</p>
     </div>
-    <div class="grid g2">
-      <figure style="margin:0;background:var(--navy-2);border-radius:18px;overflow:hidden;display:flex;flex-direction:column">
-        <button type="button" class="yt yt-169" data-yt="qZQ1opq9LSw" aria-label="Play video: Dentures would never fit right, it was driving me crazy" style="border-radius:0">
-          <img src="https://img.youtube.com/vi/qZQ1opq9LSw/maxresdefault.jpg" alt="">
-          <span class="yt-play" aria-hidden="true"></span>
+    <div class="grid stories">
+      <figure style="margin:0;display:flex;flex-direction:column;gap:12px">
+        <button type="button" class="yt yt-169" data-cf="d5dede652d0f270dacc19169b8cb6721" aria-label="Play video: Dentures would never fit right, it was driving me crazy">
+          <img src="assets/story-dentures-thumb.jpg" alt="">
         </button>
-        <div style="padding:22px 24px;display:flex;flex-direction:column;gap:8px">
-          <blockquote style="margin:0;font-size:20px;line-height:1.4;font-weight:700;color:#fff">“Dentures would never fit right, it was driving me crazy”</blockquote>
-          <figcaption style="font-size:14px;color:#BEE3F6">Teeth in a Day · Four upper implants, left with teeth the same day</figcaption>
-        </div>
+        <figcaption style="font-size:15px;line-height:1.45;color:#BEE3F6">Teeth in a Day · Four upper implants, left with teeth the same day</figcaption>
       </figure>
-      <figure style="margin:0;background:var(--navy-2);border-radius:18px;overflow:hidden;display:flex;flex-direction:column">
-        <button type="button" class="yt yt-169" data-yt="YXUmwB4Cu3c" aria-label="Play video: I was miserable and getting sicker because of my teeth" style="border-radius:0">
-          <img src="https://img.youtube.com/vi/YXUmwB4Cu3c/maxresdefault.jpg" alt="">
-          <span class="yt-play" aria-hidden="true"></span>
+      <figure style="margin:0;display:flex;flex-direction:column;gap:12px">
+        <button type="button" class="yt yt-169" data-cf="09b96cdf6f14521bc88bb96007c3318b" aria-label="Play video: I was miserable and getting sicker because of my teeth">
+          <img src="assets/story-miserable-thumb.jpg" alt="">
         </button>
-        <div style="padding:22px 24px;display:flex;flex-direction:column;gap:8px">
-          <blockquote style="margin:0;font-size:20px;line-height:1.4;font-weight:700;color:#fff">“I was miserable and getting sicker because of my teeth”</blockquote>
-          <figcaption style="font-size:14px;color:#BEE3F6">Moved from snap-in dentures to All-on-4</figcaption>
-        </div>
+        <figcaption style="font-size:15px;line-height:1.45;color:#BEE3F6">Moved from snap-in dentures to All-on-4</figcaption>
       </figure>
-    </div>
-    <div class="grid g2">
-      <figure style="margin:0;display:flex;flex-direction:column;gap:10px">
-        <button type="button" class="yt yt-169" data-yt="TeSi5Oqk1hk" aria-label="Play video: My life has never been this stable thanks to my new smile">
-          <img src="https://img.youtube.com/vi/TeSi5Oqk1hk/hqdefault.jpg" alt="">
-          <span class="yt-play" aria-hidden="true"></span>
+      <figure style="margin:0;display:flex;flex-direction:column;gap:12px">
+        <button type="button" class="yt yt-169" data-cf="3da5b91661f80740019e9ea4663b7a22" aria-label="Play video: My life has never been this stable thanks to my new smile">
+          <img src="assets/story-stable-thumb.jpg" alt="">
         </button>
-        <figcaption style="font-size:16px;line-height:1.45;color:#fff;font-weight:600">“My life has never been this stable thanks to my new smile”<span style="display:block;font-weight:400;font-size:14px;color:#BEE3F6;margin-top:2px">Failing upper teeth replaced with an implant bridge</span></figcaption>
+        <figcaption style="font-size:15px;line-height:1.45;color:#BEE3F6">Failing upper teeth replaced with an implant bridge</figcaption>
       </figure>
-      <figure style="margin:0;display:flex;flex-direction:column;gap:10px">
-        <button type="button" class="yt yt-169" data-yt="DZGVkuwzAXE" aria-label="Play video: I hated feeling so insecure because of my teeth">
-          <img src="https://img.youtube.com/vi/DZGVkuwzAXE/hqdefault.jpg" alt="">
-          <span class="yt-play" aria-hidden="true"></span>
+      <figure style="margin:0;display:flex;flex-direction:column;gap:12px">
+        <button type="button" class="yt yt-169" data-cf="09b83b4b7c5b71c019c4492b5e51dc3c" aria-label="Play video: I hated feeling so insecure because of my teeth">
+          <img src="assets/story-insecure-thumb.jpg" alt="">
         </button>
-        <figcaption style="font-size:16px;line-height:1.45;color:#fff;font-weight:600">“I hated feeling so insecure because of my teeth”<span style="display:block;font-weight:400;font-size:14px;color:#BEE3F6;margin-top:2px">Teeth removed, implants and temporary teeth placed</span></figcaption>
+        <figcaption style="font-size:15px;line-height:1.45;color:#BEE3F6">Teeth removed, implants and temporary teeth placed</figcaption>
       </figure>
     </div>
     <div class="grid g3">
