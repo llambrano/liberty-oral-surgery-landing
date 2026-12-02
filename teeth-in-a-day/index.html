@@ -216,14 +216,6 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
 </head>
 <body>
 
-<!-- Review banner: only shows while review notes are on -->
-<div class="review-banner" role="note">
-  <div class="wrap">
-    <span><strong>Draft for review.</strong> Bryan's answers are in. Everything still in <span class="ask">light yellow</span> needs input from Kali. Each tag (<a class="q" href="#questions">Q1</a>) links to the question list at the bottom.</span>
-    <a href="#questions" style="font-weight:700;color:#3D2C00">See the 3 open questions ↓</a>
-  </div>
-</div>
-
 <!-- Header -->
 <header class="top">
   <div class="wrap">
@@ -551,7 +543,6 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
   <div style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
     <div style="flex:1 1 360px;min-width:0;position:relative">
       <img src="assets/dr-mclelland-patient-mirror.jpg" alt="Dr. Bryan McLelland and a Liberty team member with a smiling patient looking at her new teeth in a mirror" style="width:100%;height:400px;object-fit:cover;object-position:90% 40%;border-radius:20px;display:block">
-      <a class="q" href="#q15" style="position:absolute;top:12px;right:12px;margin:0">Q15 · Kali · photo OK?</a>
     </div>
     <div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:16px">
       <span class="chip">Meet your surgeon</span>
@@ -594,9 +585,8 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
         <a class="btn to-form" href="#book" style="background:#fff;color:var(--btn)">See if I'm a candidate</a>
         <a href="tel:5098222774" style="color:#fff;font-weight:700;padding:14px 4px">or call (509) 822-2774</a>
       </div>
-      <div class="ask-block" style="display:flex;gap:16px;align-items:center;padding:18px;background:#FFF6C2">
-        <a class="q" href="#q14">Q14 · Kali</a>
-        <div style="width:64px;height:64px;border-radius:999px;background:#fff;border:2px dashed var(--ask-line);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--ask-ink);text-align:center;flex:0 0 auto">Kali's photo</div>
+      <div style="display:flex;gap:16px;align-items:center;padding:18px;background:#fff;border-radius:16px">
+        <img src="assets/kali-liberty.jpg" alt="Kali, Liberty Oral Surgery" width="64" height="64" style="width:64px;height:64px;border-radius:999px;object-fit:cover;display:block;flex:0 0 auto">
         <div style="color:var(--ink);display:flex;flex-direction:column;gap:2px">
           <strong style="font-size:17px;color:var(--navy)">Hi, I'm Kali.</strong>
           <span style="font-size:15px">I'll walk you through every step, from your first call to your final teeth.</span>
@@ -612,7 +602,7 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
     <div class="card" style="padding:28px">
       <span style="font-weight:800;font-size:22px;color:var(--navy)">Spokane Valley, WA</span>
       <span style="font-size:16px;line-height:1.6;color:var(--body)">507 N Sullivan Rd, Suite 120<br>Spokane Valley, WA 99037</span>
-      <span class="small"><span class="ask">Mon–Fri [hours]</span> <a class="q" href="#q16">Q16 · Kali</a></span>
+      <span class="small">Mon–Fri 8 AM–5 PM · Teeth in a Day surgery at this office</span>
       <div style="display:flex;flex-wrap:wrap;gap:16px;padding-top:6px">
         <a href="tel:5098222774" style="font-weight:600;font-size:16px;padding:10px 0">New patients: (509) 822-2774</a>
         <a href="https://www.google.com/maps/search/?api=1&query=507+N+Sullivan+Rd+Suite+120+Spokane+Valley+WA+99037" style="font-weight:600;font-size:16px;padding:10px 0">Get directions →</a>
@@ -621,27 +611,12 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
     <div class="card" style="padding:28px">
       <span style="font-weight:800;font-size:22px;color:var(--navy)">Post Falls, ID</span>
       <span style="font-size:16px;line-height:1.6;color:var(--body)">602 N Calgary Ct, Suite 202<br>Post Falls, ID 83854</span>
-      <span class="small"><span class="ask">Mon–Fri [hours]</span> <a class="q" href="#q16">Q16 · Kali</a></span>
+      <span class="small">Mon–Fri 8 AM–5 PM · Teeth in a Day surgery at this office</span>
       <div style="display:flex;flex-wrap:wrap;gap:16px;padding-top:6px">
         <a href="tel:5098222774" style="font-weight:600;font-size:16px;padding:10px 0">New patients: (509) 822-2774</a>
         <a href="https://www.google.com/maps/search/?api=1&query=602+N+Calgary+Ct+Suite+202+Post+Falls+ID+83854" style="font-weight:600;font-size:16px;padding:10px 0">Get directions →</a>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- Questions for the Liberty team (hidden when review notes are off) -->
-<section id="questions">
-  <div class="wrap" style="padding-top:64px;padding-bottom:72px;display:flex;flex-direction:column;gap:24px">
-    <div class="sec-head">
-      <h2>Questions for the Liberty team</h2>
-      <p class="lead" style="color:var(--ink)">Each answer fills a yellow area on the page above. Short answers are fine — I'll write the final copy.</p>
-    </div>
-    <ol>
-      <li id="q14"><span class="qn">Q14</span><span><span class="who-tag">Kali:</span> A friendly photo of you for the booking section, and is it OK to say you'll be the one who calls?</span></li>
-      <li id="q15"><span class="qn">Q15</span><span><span class="who-tag">Kali:</span> The surgeon photo is a still from Liberty's "Why are dental implants worth the investment?" video. Is it OK to use it here, and is there a higher-resolution original from that shoot?</span></li>
-      <li id="q16"><span class="qn">Q16</span><span><span class="who-tag">Kali:</span> Office hours for both locations, and are Teeth in a Day surgeries done at both?</span></li>
-    </ol>
   </div>
 </section>
 
@@ -663,18 +638,8 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
   <a href="#book" style="flex:2 1 0;text-align:center;background:var(--btn);color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:14px;border-radius:12px">See if I'm a candidate</a>
 </div>
 
-<button class="review-toggle" id="toggle" type="button">Hide review notes</button>
-
 <script>
 (function(){
-  // Review notes on/off (?clean=1 opens the page without them)
-  var toggle=document.getElementById('toggle');
-  function setClean(on){document.body.classList.toggle('clean',on);toggle.textContent=on?'Show review notes':'Hide review notes';}
-  if(/[?&]clean=1/.test(location.search)) setClean(true);
-  // In review mode, open the FAQ answers that need confirmation so the yellow is visible
-  if(!document.body.classList.contains('clean')) document.querySelectorAll('.faq details').forEach(function(d){ if(d.querySelector('.ask')) d.open=true; });
-  toggle.addEventListener('click',function(){setClean(!document.body.classList.contains('clean'));});
-
   // Candidacy check
   var form=document.getElementById('quiz'), steps=form.querySelectorAll('.qstep'), cur=1, total=steps.length, tries=0;
   var next=document.getElementById('next'), back=document.getElementById('back'), bar=document.getElementById('bar'), num=document.getElementById('stepnum'), left=document.getElementById('stepleft');

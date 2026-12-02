@@ -15,7 +15,7 @@ Open `index.html` in a browser. Single static page, no build step.
 - `assets/kathleen-before-after.jpg`, `assets/donna-testimonial.jpg`, `assets/implants-video-poster.jpg` — temporary frames taken from the current page; replace with the original images or YouTube embeds (Q8)
 
 ## Before launch
-- Bryan answered Q1–Q13 and Q17 (Dec 2, 2026). Still open: Q14 Kali photo, Q15 surgeon photo OK / higher-res, Q16 office hours and whether both offices do Teeth in a Day. Ask Liberty for the official AAAHC accreditation seal file to replace the text badge.
+- All questions answered (Bryan Q1–Q13, Q17; Kali Q14–Q16, Dec 2, 2026). Page is launch-ready; review markers removed. Ask Liberty for the official AAAHC seal file to replace the text badge if wanted.
 - Wire the candidacy form to Nelva / Sublogic (see `TODO` in the script)
 - Phone: (509) 822-2774 (new-patient line, confirmed by Kali)
 - Review figures (Nov 19, 2026): 1,051 Google reviews, 4.8 Spokane Valley / 4.9 Post Falls. Nov 24, 2026 pull: 71 reviews mention implants or dentures; quotes from Shanna S., Mike A. and Kathleen T. (public Google reviews, all full-arch). Videos: 4 Liberty YouTube patient stories checked against their transcripts as full-arch / All-on-4 / Teeth in a Day (Dec 1, 2026). Refresh by hand about every 6 months
