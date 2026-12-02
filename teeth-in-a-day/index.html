@@ -402,9 +402,9 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
       </div>
     </div>
     <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
-      <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;background:#1D6E99 url(assets/implants-video-poster.jpg) center/cover no-repeat">
-        <iframe src="https://www.youtube-nocookie.com/embed/TydQfSUj1aE?rel=0" title="Considering dental implants? A short overview from Liberty Oral Surgery" loading="lazy" style="border:0;position:absolute;inset:0;width:100%;height:100%" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      </div>
+      <button type="button" class="yt yt-169" data-cf="6ad07798bf5ef3030d51d61c627ec2c7" aria-label="Play video: Considering dental implants? (1:21)" style="border-radius:16px">
+        <img src="assets/considering-implants-thumb.jpg" alt="">
+      </button>
       <span style="font-size:15px;color:var(--body)">Considering dental implants? A short overview from our team.</span>
     </div>
   </div>
@@ -807,11 +807,11 @@ fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px
   }
 
   // Click-to-play YouTube: loads the player only when someone taps
-  document.querySelectorAll('.yt[data-yt]').forEach(function(b){
+  document.querySelectorAll('.yt[data-yt],.yt[data-cf]').forEach(function(b){
     b.addEventListener('click',function(){
       var h=b.offsetHeight, f=document.createElement('iframe');
-      f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&modestbranding=1';
-      f.title=b.getAttribute('aria-label'); f.allow='autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen=true;
+      f.src=b.dataset.cf?'https://customer-f444fklkmavim2ky.cloudflarestream.com/'+b.dataset.cf+'/iframe?autoplay=true&preload=auto':'https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&modestbranding=1';
+      f.title=b.getAttribute('aria-label'); f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
       var w=document.createElement('div'); w.className=b.className; w.style.height=h+'px'; w.appendChild(f);
       b.replaceWith(w);
     });
